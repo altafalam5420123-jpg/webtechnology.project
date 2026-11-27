@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 2: HTML5 & Web Page Structure - Comprehensive educational notes on HTML tags, document anatomy, forms, semantic layout, tables, audio/video, and entities.">
+  <title>Unit 2: HTML5 &amp; Web Page Structure | Web Technology</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Creator Bar -->
+  <aside class="creator-banner" aria-label="Project Credits">
+    <div class="creator-banner-inner">
+      <span class="badge-pill">Academic Project</span>
+      <span class="creator-name">Created by <strong>Altaf Alam</strong></span>
+      <span class="creator-sep">•</span>
+      <span class="creator-credit">Designed &amp; Developed with AI Assistance</span>
+    </div>
+  </aside>
+
+  <!-- Main Navigation Header -->
+  <header class="main-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Web Technology Home">
+        <div class="logo-badge">&lt;/&gt;</div>
+        <div class="brand-text">
+          <span>WEB TECHNOLOGY</span>
+          <span class="brand-subtitle">5-Unit Curriculum Portal</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#units" class="nav-link">All Units</a></li>
+          <li><a href="unit1.html" class="nav-link">Unit 1</a></li>
+          <li><a href="unit2.html" class="nav-link active">Unit 2</a></li>
+          <li><a href="unit3.html" class="nav-link">Unit 3</a></li>
+          <li><a href="unit4.html" class="nav-link">Unit 4</a></li>
+          <li><a href="unit5.html" class="nav-link">Unit 5</a></li>
+          <li><a href="unit3.html" class="nav-btn-highlight">Next: Unit 3 &rarr;</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Unit Hero Header -->
+    <section class="unit-hero">
+      <div class="container">
+        <div class="unit-hero-top">
+          <span class="unit-pill pill-2">Unit 02</span>
+          <span class="topic-tag">Document Architecture &amp; Semantic Web</span>
+        </div>
+        <h1 class="unit-hero-title">HTML5 &amp; Web Page Structure</h1>
+        <p class="unit-hero-intro">
+          HyperText Markup Language (HTML5) is the universal skeleton of the web. This unit covers document structure, modern semantic elements, data tables, accessible input forms, multimedia embedding, and clean markup syntax.
+        </p>
+        <div class="unit-meta-row">
+          <div class="unit-meta-item"><span>📖</span> <strong>19 Major Topics</strong></div>
+          <div class="unit-meta-item"><span>⏱️</span> <strong>Estimated Study:</strong> 55 Mins</div>
+          <div class="unit-meta-item"><span>🎯</span> <strong>Key Focus:</strong> Semantic Tags, HTML5 Form Validation, Tables &amp; Media</div>
+        </div>
+
+        <!-- Table of Contents -->
+        <nav class="toc-card" aria-label="Table of Contents">
+          <div class="toc-header">
+            <span>📑</span> Table of Contents (Direct Topic Jump)
+          </div>
+          <ul class="toc-grid">
+            <li class="toc-item"><a href="#intro-html"><span class="toc-num">01.</span> Introduction to HTML</a></li>
+            <li class="toc-item"><a href="#evolution-html"><span class="toc-num">02.</span> Evolution of HTML</a></li>
+            <li class="toc-item"><a href="#doc-structure"><span class="toc-num">03.</span> HTML Document Structure</a></li>
+            <li class="toc-item"><a href="#doctype"><span class="toc-num">04.</span> The DOCTYPE Declaration</a></li>
+            <li class="toc-item"><a href="#core-tags"><span class="toc-num">05.</span> HTML, HEAD, TITLE &amp; BODY</a></li>
+            <li class="toc-item"><a href="#headings-paragraphs"><span class="toc-num">06.</span> Headings and Paragraphs</a></li>
+            <li class="toc-item"><a href="#formatting-tags"><span class="toc-num">07.</span> Text Formatting Tags</a></li>
+            <li class="toc-item"><a href="#attributes"><span class="toc-num">08.</span> HTML Attributes</a></li>
+            <li class="toc-item"><a href="#links-hyperlinks"><span class="toc-num">09.</span> Links and Hyperlinks</a></li>
+            <li class="toc-item"><a href="#images"><span class="toc-num">10.</span> Images &amp; Picture Element</a></li>
+            <li class="toc-item"><a href="#lists"><span class="toc-num">11.</span> Ordered &amp; Unordered Lists</a></li>
+            <li class="toc-item"><a href="#tables"><span class="toc-num">12.</span> HTML Data Tables</a></li>
+            <li class="toc-item"><a href="#forms"><span class="toc-num">13.</span> HTML Forms &amp; Methods</a></li>
+            <li class="toc-item"><a href="#input-types"><span class="toc-num">14.</span> Modern Input Types &amp; Controls</a></li>
+            <li class="toc-item"><a href="#semantic-elements"><span class="toc-num">15.</span> Semantic HTML5 Elements</a></li>
+            <li class="toc-item"><a href="#audio-video"><span class="toc-num">16.</span> Audio and Video Embedding</a></li>
+            <li class="toc-item"><a href="#iframes"><span class="toc-num">17.</span> Iframes &amp; Embedded Contexts</a></li>
+            <li class="toc-item"><a href="#entities"><span class="toc-num">18.</span> HTML Entities &amp; Symbols</a></li>
+            <li class="toc-item"><a href="#practical-example"><span class="toc-num">19.</span> Complete HTML5 Page Example</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Content Sections -->
+    <div class="unit-content container">
+
+      <!-- Topic 1 -->
+      <section class="topic-section" id="intro-html">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 01</span>
+          <h2 class="topic-title">Introduction to HTML</h2>
+        </header>
+        <p>
+          <strong>HTML (HyperText Markup Language)</strong> is the standard markup language used to build the foundational structure of web pages and web applications.
+        </p>
+        <ul style="margin-left: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong>HyperText:</strong> Text containing cross-reference hyperlinks that connect to other documents across the World Wide Web.</li>
+          <li><strong>Markup Language:</strong> A system of annotating a plain text document with syntactical <em>tags</em> that instruct web browsers how to organize, interpret, and visually present content.</li>
+        </ul>
+        <div class="callout callout-tip">
+          <div class="callout-icon">💡</div>
+          <div class="callout-body">
+            <h4 class="callout-title">HTML is Not a Programming Language</h4>
+            <p>HTML is a declarative markup language. It has no logic statements (loops, conditionals, arithmetic), variables, or memory pointers. It strictly models document hierarchy and semantics.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 2 -->
+      <section class="topic-section" id="evolution-html">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 02</span>
+          <h2 class="topic-title">Evolution of HTML</h2>
+        </header>
+        <p>
+          HTML has undergone significant revisions since its inception by Tim Berners-Lee in 1991:
+        </p>
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th>HTML Version</th>
+                <th>Year</th>
+                <th>Key Innovations &amp; Milestone Features</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>HTML 1.0 / Tags</strong></td>
+                <td>1991 &ndash; 1993</td>
+                <td>Original 18 tags; basic text display, headings, and hyperlinks.</td>
+              </tr>
+              <tr>
+                <td><strong>HTML 2.0</strong></td>
+                <td>1995</td>
+                <td>First standardized specification (RFC 1866); introduced interactive forms and file uploads.</td>
+              </tr>
+              <tr>
+                <td><strong>HTML 3.2</strong></td>
+                <td>1997</td>
+                <td>W3C standard; added tables, applets, text flow around images, superscripts/subscripts.</td>
+              </tr>
+              <tr>
+                <td><strong>HTML 4.01</strong></td>
+                <td>1999</td>
+                <td>Separation of presentation and structure via CSS stylesheets; introduced scripting and frames.</td>
+              </tr>
+              <tr>
+                <td><strong>XHTML 1.0</strong></td>
+                <td>2000</td>
+                <td>Reformulation of HTML 4.01 in XML syntax; strict parsing (all tags must close, lowercase only).</td>
+              </tr>
+              <tr>
+                <td><strong>HTML5 (Living Standard)</strong></td>
+                <td>2014 &ndash; Present</td>
+                <td>Semantic tags, native multimedia (<code>&lt;audio&gt;</code>, <code>&lt;video&gt;</code>), Canvas API, Web Storage, and offline caching. Managed by WHATWG.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Topic 3 -->
+      <section class="topic-section" id="doc-structure">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 03</span>
+          <h2 class="topic-title">HTML Document Structure</h2>
+        </header>
+        <p>
+          Every valid HTML5 document follows a strict hierarchical tree structure consisting of a root element enclosing two primary child branches: the <code>&lt;head&gt;</code> (metadata) and the <code>&lt;body&gt;</code> (visible content).
+        </p>
+
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Standard HTML5 Document Skeleton</span>
+            <span class="code-lang-badge">HTML5</span>
+          </div>
+          <div class="code-block"><span class="syn-tag">&lt;!DOCTYPE <span class="syn-attr">html</span>&gt;</span>
+<span class="syn-tag">&lt;html <span class="syn-attr">lang</span>=<span class="syn-str">"en"</span>&gt;</span>
+  <span class="syn-tag">&lt;head&gt;</span>
+    <span class="syn-tag">&lt;meta <span class="syn-attr">charset</span>=<span class="syn-str">"UTF-8"</span>&gt;</span>
+    <span class="syn-tag">&lt;meta <span class="syn-attr">name</span>=<span class="syn-str">"viewport"</span> <span class="syn-attr">content</span>=<span class="syn-str">"width=device-width, initial-scale=1.0"</span>&gt;</span>
+    <span class="syn-tag">&lt;title&gt;</span>Document Title<span class="syn-tag">&lt;/title&gt;</span>
+  <span class="syn-tag">&lt;/head&gt;</span>
+  <span class="syn-tag">&lt;body&gt;</span>
+    <span class="syn-tag">&lt;h1&gt;</span>Hello, World!<span class="syn-tag">&lt;/h1&gt;</span>
+    <span class="syn-tag">&lt;p&gt;</span>This is the visible viewport content.<span class="syn-tag">&lt;/p&gt;</span>
+  <span class="syn-tag">&lt;/body&gt;</span>
+<span class="syn-tag">&lt;/html&gt;</span></div>
+        </div>
+      </section>
+
+      <!-- Topic 4 -->
+      <section class="topic-section" id="doctype">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 04</span>
+          <h2 class="topic-title">The DOCTYPE Declaration</h2>
+        </header>
+        <p>
+          The <code>&lt;!DOCTYPE html&gt;</code> directive must be the very first line of code in any HTML file before the <code>&lt;html&gt;</code> tag. It is not an HTML element; it is an instruction to the web browser indicating the version of the markup language used.
+        </p>
+        <p>
+          In HTML5, the DOCTYPE declaration is simplified to:
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">HTML5 DOCTYPE</span>
+            <span class="code-lang-badge">HTML</span>
+          </div>
+          <div class="code-block"><span class="syn-tag">&lt;!DOCTYPE <span class="syn-attr">html</span>&gt;</span></div>
+        </div>
+        <div class="callout callout-exam">
+          <div class="callout-icon">📝</div>
+          <div class="callout-body">
+            <h4 class="callout-title">Quirks Mode vs Standards Mode</h4>
+            <p>If the DOCTYPE is omitted, modern browsers render the page in <strong>Quirks Mode</strong> (mimicking legacy bugs from Netscape and Internet Explorer 5). Providing <code>&lt;!DOCTYPE html&gt;</code> triggers <strong>Standards Mode</strong>, guaranteeing modern CSS box model compliance.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 5 -->
+      <section class="topic-section" id="core-tags">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 05</span>
+          <h2 class="topic-title">HTML, HEAD, TITLE, and BODY Tags</h2>
+        </header>
+        <ul style="margin-left: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong><code>&lt;html&gt;</code>:</strong> The root element that wraps all content on the page. The <code>lang="en"</code> attribute declares the natural language for search engines and screen readers.</li>
+          <li><strong><code>&lt;head&gt;</code>:</strong> The container for machine-readable metadata. It holds character encoding (<code>&lt;meta charset="UTF-8"&gt;</code>), responsive viewport rules, stylesheet links, and scripts. Nothing inside the head is directly rendered in the page viewport.</li>
+          <li><strong><code>&lt;title&gt;</code>:</strong> Specifies the text displayed on the browser tab, bookmarks bar, and search engine results pages (SERP).</li>
+          <li><strong><code>&lt;body&gt;</code>:</strong> Contains all human-visible content: text, links, images, tables, video, and UI components.</li>
+        </ul>
+      </section>
+
+      <!-- Topic 6 -->
+      <section class="topic-section" id="headings-paragraphs">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 06</span>
+          <h2 class="topic-title">Headings and Paragraphs</h2>
+        </header>
+        <p>
+          HTML provides 6 levels of structural headings, ranging from <code>&lt;h1&gt;</code> (highest significance) down to <code>&lt;h6&gt;</code> (lowest significance).
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Headings and Paragraph Tags</span>
+            <span class="code-lang-badge">HTML</span>
+          </div>
+          <div class="code-block"><span class="syn-tag">&lt;h1&gt;</span>Primary Document Heading (1 per page for SEO)<span class="syn-tag">&lt;/h1&gt;</span>
+<span class="syn-tag">&lt;h2&gt;</span>Major Chapter or Section Heading<span class="syn-tag">&lt;/h2&gt;</span>
+<span class="syn-tag">&lt;h3&gt;</span>Sub-topic Heading<span class="syn-tag">&lt;/h3&gt;</span>
+<span class="syn-tag">&lt;p&gt;</span>Paragraphs are block-level elements for running body copy.<span class="syn-tag">&lt;/p&gt;</span>
+<span class="syn-tag">&lt;p&gt;</span>Line breaks can be forced using <span class="syn-tag">&lt;br&gt;</span> and dividers via <span class="syn-tag">&lt;hr&gt;</span>.<span class="syn-tag">&lt;/p&gt;</span></div>
+        </div>
+      </section>
+
+      <!-- Topic 7 -->
+      <section class="topic-section" id="formatting-tags">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 07</span>
+          <h2 class="topic-title">Text Formatting Tags</h2>
+        </header>
+        <p>
+          HTML distinguishes between <em>physical presentation tags</em> and <em>semantic meaning tags</em>:
+        </p>
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th>Tag</th>
+                <th>Semantic Meaning</th>
+                <th>Rendered Visual Appearance</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>&lt;strong&gt;</code></td>
+                <td>Indicates strong importance, seriousness, or urgency.</td>
+                <td><strong>Bold weight</strong></td>
+              </tr>
+              <tr>
+                <td><code>&lt;em&gt;</code></td>
+                <td>Emphasized stress that alters sentence meaning.</td>
+                <td><em>Italic style</em></td>
+              </tr>
+              <tr>
+                <td><code>&lt;mark&gt;</code></td>
+                <td>Highlighted text due to relevance in context.</td>
+                <td><mark style="background: #facc15; color: #000; padding: 0 4px; border-radius: 2px;">Yellow Highlight</mark></td>
+              </tr>
+              <tr>
+                <td><code>&lt;del&gt;</code> &amp; <code>&lt;ins&gt;</code></td>
+                <td>Deleted (struck-through) and Inserted (underlined) text.</td>
+                <td><del>Old Price: $50</del> <ins style="color:#34d399;">New: $30</ins></td>
+              </tr>
+              <tr>
+                <td><code>&lt;sub&gt;</code> &amp; <code>&lt;sup&gt;</code></td>
+                <td>Subscript and Superscript characters.</td>
+                <td>H<sub>2</sub>O and E = mc<sup>2</sup></td>
+              </tr>
+              <tr>
+                <td><code>&lt;code&gt;</code> &amp; <code>&lt;pre&gt;</code></td>
+                <td>Inline code snippet and Pre-formatted monospace block.</td>
+                <td><code>console.log()</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Topic 8 -->
+      <section class="topic-section" id="attributes">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 08</span>
+          <h2 class="topic-title">HTML Attributes</h2>
+        </header>
+        <p>
+          Attributes provide extra configuration and metadata to HTML elements. They are always declared inside the element's opening tag in <code>name="value"</code> pairs.
+        </p>
+        <ul style="margin-left: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><code>id</code>: A unique document-wide identifier (e.g., <code>id="header-nav"</code>). Must be unique to exactly one element per page.</li>
+          <li><code>class</code>: A non-unique classification used to apply shared CSS styling and JavaScript behavior across multiple elements.</li>
+          <li><code>title</code>: Displays advisory tooltip text when the user hovers a mouse pointer over the element.</li>
+          <li><code>style</code>: Applies inline CSS styling directly onto the element.</li>
+        </ul>
+      </section>
+
+      <!-- Topic 9 -->
+      <section class="topic-section" id="links-hyperlinks">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 09</span>
+          <h2 class="topic-title">Links and Hyperlinks</h2>
+        </header>
+        <p>
+          Hyperlinks are created using the anchor element: <code>&lt;a&gt;</code>. The target URL is designated via the <code>href</code> attribute.
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Anchor Tag Configurations</span>
+            <span class="code-lang-badge">HTML</span>
+          </div>
+          <div class="code-block"><span class="syn-comm">&lt;!-- 1. Absolute Link to External Webpage --&gt;</span>
+<span class="syn-tag">&lt;a <span class="syn-attr">href</span>=<span class="syn-str">"https://developer.mozilla.org"</span> <span class="syn-attr">target</span>=<span class="syn-str">"_blank"</span> <span class="syn-attr">rel</span>=<span class="syn-str">"noopener noreferrer"</span>&gt;</span>MDN Docs<span class="syn-tag">&lt;/a&gt;</span>
+
+<span class="syn-comm">&lt;!-- 2. Relative Link to Local Page --&gt;</span>
+<span class="syn-tag">&lt;a <span class="syn-attr">href</span>=<span class="syn-str">"unit1.html"</span>&gt;</span>Return to Unit 1<span class="syn-tag">&lt;/a&gt;</span>
+
+<span class="syn-comm">&lt;!-- 3. Bookmark Jump Link (Internal Fragment) --&gt;</span>
+<span class="syn-tag">&lt;a <span class="syn-attr">href</span>=<span class="syn-str">"#tables"</span>&gt;</span>Jump to Tables Section<span class="syn-tag">&lt;/a&gt;</span>
+
+<span class="syn-comm">&lt;!-- 4. Protocol Mailto Link --&gt;</span>
+<span class="syn-tag">&lt;a <span class="syn-attr">href</span>=<span class="syn-str">"mailto:student@college.edu"</span>&gt;</span>Email Professor<span class="syn-tag">&lt;/a&gt;</span></div>
+        </div>
+      </section>
+
+      <!-- Topic 10 -->
+      <section class="topic-section" id="images">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 10</span>
+          <h2 class="topic-title">Images &amp; Responsive Pictures</h2>
+        </header>
+        <p>
+          Images are embedded using the void (self-closing) <code>&lt;img&gt;</code> tag.
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Image Syntax</span>
+            <span class="code-lang-badge">HTML</span>
+          </div>
+          <div class="code-block"><span class="syn-tag">&lt;img <span class="syn-attr">src</span>=<span class="syn-str">"images/web-diagram.png"</span> 
+     <span class="syn-attr">alt</span>=<span class="syn-str">"Client-Server Architecture Diagram"</span> 
+     <span class="syn-attr">width</span>=<span class="syn-str">"800"</span> <span class="syn-attr">height</span>=<span class="syn-str">"450"</span> 
+     <span class="syn-attr">loading</span>=<span class="syn-str">"lazy"</span>&gt;</span></div>
+        </div>
+        <div class="callout callout-important">
+          <div class="callout-icon">⚠️</div>
+          <div class="callout-body">
+            <h4 class="callout-title">The Critical Importance of the alt Attribute</h4>
+            <p>The <code>alt</code> (alternative text) attribute is legally mandated by accessibility (WCAG) guidelines. It describes visual content to visually impaired users navigating via screen readers and renders if the network connection fails to load the image.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 11 -->
+      <section class="topic-section" id="lists">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 11</span>
+          <h2 class="topic-title">Ordered, Unordered, and Description Lists</h2>
+        </header>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+          <div class="code-container" style="margin: 0;">
+            <div class="code-header">
+              <span class="code-title">Unordered vs Ordered Lists</span>
+              <span class="code-lang-badge">HTML</span>
+            </div>
+            <div class="code-block"><span class="syn-comm">&lt;!-- Unordered List (Bullet points) --&gt;</span>
+<span class="syn-tag">&lt;ul&gt;</span>
+  <span class="syn-tag">&lt;li&gt;</span>HTML5 Markup<span class="syn-tag">&lt;/li&gt;</span>
+  <span class="syn-tag">&lt;li&gt;</span>CSS3 Styling<span class="syn-tag">&lt;/li&gt;</span>
+<span class="syn-tag">&lt;/ul&gt;</span>
+
+<span class="syn-comm">&lt;!-- Ordered List (Numbered) --&gt;</span>
+<span class="syn-tag">&lt;ol <span class="syn-attr">type</span>=<span class="syn-str">"1"</span> <span class="syn-attr">start</span>=<span class="syn-str">"1"</span>&gt;</span>
+  <span class="syn-tag">&lt;li&gt;</span>Parse DNS<span class="syn-tag">&lt;/li&gt;</span>
+  <span class="syn-tag">&lt;li&gt;</span>Open TCP Socket<span class="syn-tag">&lt;/li&gt;</span>
+<span class="syn-tag">&lt;/ol&gt;</span></div>
+          </div>
+          <div class="code-container" style="margin: 0;">
+            <div class="code-header">
+              <span class="code-title">Description List (&lt;dl&gt;)</span>
+              <span class="code-lang-badge">HTML</span>
+            </div>
+            <div class="code-block"><span class="syn-comm">&lt;!-- Term and Definition pairs --&gt;</span>
+<span class="syn-tag">&lt;dl&gt;</span>
+  <span class="syn-tag">&lt;dt&gt;</span>HTTP<span class="syn-tag">&lt;/dt&gt;</span>
+  <span class="syn-tag">&lt;dd&gt;</span>HyperText Transfer Protocol<span class="syn-tag">&lt;/dd&gt;</span>
+  <span class="syn-tag">&lt;dt&gt;</span>DNS<span class="syn-tag">&lt;/dt&gt;</span>
+  <span class="syn-tag">&lt;dd&gt;</span>Domain Name System<span class="syn-tag">&lt;/dd&gt;</span>
+<span class="syn-tag">&lt;/dl&gt;</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 12 -->
+      <section class="topic-section" id="tables">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 12</span>
+          <h2 class="topic-title">HTML Data Tables</h2>
+        </header>
+        <p>
+          Tables represent two-dimensional structured tabular data using rows and columns. Semantic tables should always use <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, and <code>&lt;tfoot&gt;</code>.
+        </p>
+
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Table with Colspan and Rowspan</span>
+            <span class="code-lang-badge">HTML</span>
+          </div>
+          <div class="code-block"><span class="syn-tag">&lt;table <span class="syn-attr">border</span>=<span class="syn-str">"1"</span>&gt;</span>
+  <span class="syn-tag">&lt;caption&gt;</span>Student Marks Sheet<span class="syn-tag">&lt;/caption&gt;</span>
+  <span class="syn-tag">&lt;thead&gt;</span>
+    <span class="syn-tag">&lt;tr&gt;</span>
+      <span class="syn-tag">&lt;th <span class="syn-attr">rowspan</span>=<span class="syn-str">"2"</span>&gt;</span>Roll No<span class="syn-tag">&lt;/th&gt;</span>
+      <span class="syn-tag">&lt;th <span class="syn-attr">rowspan</span>=<span class="syn-str">"2"</span>&gt;</span>Student Name<span class="syn-tag">&lt;/th&gt;</span>
+      <span class="syn-tag">&lt;th <span class="syn-attr">colspan</span>=<span class="syn-str">"2"</span>&gt;</span>Marks<span class="syn-tag">&lt;/th&gt;</span>
+    <span class="syn-tag">&lt;/tr&gt;</span>
+    <span class="syn-tag">&lt;tr&gt;</span>
+      <span class="syn-tag">&lt;th&gt;</span>Theory<span class="syn-tag">&lt;/th&gt;</span>
+      <span class="syn-tag">&lt;th&gt;</span>Practical<span class="syn-tag">&lt;/th&gt;</span>
+    <span class="syn-tag">&lt;/tr&gt;</span>
+  <span class="syn-tag">&lt;/thead&gt;</span>
+  <span class="syn-tag">&lt;tbody&gt;</span>
+    <span class="syn-tag">&lt;tr&gt;</span>
+      <span class="syn-tag">&lt;td&gt;</span>101<span class="syn-tag">&lt;/td&gt;</span>
+      <span class="syn-tag">&lt;td&gt;</span>Altaf Alam<span class="syn-tag">&lt;/td&gt;</span>
+      <span class="syn-tag">&lt;td&gt;</span>94<span class="syn-tag">&lt;/td&gt;</span>
+      <span class="syn-tag">&lt;td&gt;</span>98<span class="syn-tag">&lt;/td&gt;</span>
+    <span class="syn-tag">&lt;/tr&gt;</span>
+  <span class="syn-tag">&lt;/tbody&gt;</span>
+<span class="syn-tag">&lt;/table&gt;</span></div>
+        </div>
+      </section>
+
+      <!-- Topic 13 -->
+      <section class="topic-section" id="forms">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 13</span>
+          <h2 class="topic-title">HTML Forms &amp; Submission Methods</h2>
+        </header>
+        <p>
+          The <code>&lt;form&gt;</code> element captures user inputs and transmits them to a backend server endpoint.
+        </p>
+        <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong><code>action</code> attribute:</strong> The destination URL where the collected form payload will be transmitted (e.g., <code>action="/process-login.php"</code>).</li>
+          <li><strong><code>method</code> attribute:</strong> The HTTP method used to send data:
+            <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+              <li><strong><code>GET</code>:</strong> Appends form parameters directly to the URL query string (<code>?user=altaf&amp;role=admin</code>). Visible in browser history; unsuitable for sensitive passwords; limited size.</li>
+              <li><strong><code>POST</code>:</strong> Packages data inside the HTTP message request body. Invisible in the URL; suitable for passwords, credit cards, and binary file uploads.</li>
+            </ul>
+          </li>
+          <li><strong><code>enctype</code> attribute:</strong> Specifies encoding. Set to <code>multipart/form-data</code> when submitting files via <code>&lt;input type="file"&gt;</code>.</li>
+        </ul>
+      </section>
+
+      <!-- Topic 14 -->
+      <section class="topic-section" id="input-types">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 14</span>
+          <h2 class="topic-title">Modern HTML5 Input Types &amp; Form Controls</h2>
+        </header>
+        <p>
+          HTML5 introduced rich native validation and mobile-optimized keyboards via specific <code>type</code> attributes:
+        </p>
+
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">HTML5 Input Types &amp; Attributes</span>
+            <span class="code-lang-badge">HTML5</span>
+          </div>
+          <div class="code-block"><span class="syn-tag">&lt;form <span class="syn-attr">action</span>=<span class="syn-str">"/submit"</span> <span class="syn-attr">method</span>=<span class="syn-str">"POST"</span>&gt;</span>
+  <span class="syn-comm">&lt;!-- Text, Email &amp; Password with Required &amp; Pattern Validation --&gt;</span>
+  <span class="syn-tag">&lt;label <span class="syn-attr">for</span>=<span class="syn-str">"username"</span>&gt;</span>Full Name:<span class="syn-tag">&lt;/label&gt;</span>
+  <span class="syn-tag">&lt;input <span class="syn-attr">type</span>=<span class="syn-str">"text"</span> <span class="syn-attr">id</span>=<span class="syn-str">"username"</span> <span class="syn-attr">name</span>=<span class="syn-str">"fullname"</span> <span class="syn-attr">required</span> <span class="syn-attr">placeholder</span>=<span class="syn-str">"e.g. Altaf Alam"</span>&gt;</span>
+
+  <span class="syn-tag">&lt;label <span class="syn-attr">for</span>=<span class="syn-str">"useremail"</span>&gt;</span>Email Address:<span class="syn-tag">&lt;/label&gt;</span>
+  <span class="syn-tag">&lt;input <span class="syn-attr">type</span>=<span class="syn-str">"email"</span> <span class="syn-attr">id</span>=<span class="syn-str">"useremail"</span> <span class="syn-attr">name</span>=<span class="syn-str">"email"</span> <span class="syn-attr">required</span>&gt;</span>
+
+  <span class="syn-tag">&lt;label <span class="syn-attr">for</span>=<span class="syn-str">"age"</span>&gt;</span>Age (18-99):<span class="syn-tag">&lt;/label&gt;</span>
+  <span class="syn-tag">&lt;input <span class="syn-attr">type</span>=<span class="syn-str">"number"</span> <span class="syn-attr">id</span>=<span class="syn-str">"age"</span> <span class="syn-attr">name</span>=<span class="syn-str">"age"</span> <span class="syn-attr">min</span>=<span class="syn-str">"18"</span> <span class="syn-attr">max</span>=<span class="syn-str">"99"</span>&gt;</span>
+
+  <span class="syn-comm">&lt;!-- Date, Color, and Range Pickers --&gt;</span>
+  <span class="syn-tag">&lt;input <span class="syn-attr">type</span>=<span class="syn-str">"date"</span> <span class="syn-attr">name</span>=<span class="syn-str">"dob"</span>&gt;</span>
+  <span class="syn-tag">&lt;input <span class="syn-attr">type</span>=<span class="syn-str">"color"</span> <span class="syn-attr">name</span>=<span class="syn-str">"theme_color"</span> <span class="syn-attr">value</span>=<span class="syn-str">"#00f2fe"</span>&gt;</span>
+  <span class="syn-tag">&lt;input <span class="syn-attr">type</span>=<span class="syn-str">"range"</span> <span class="syn-attr">name</span>=<span class="syn-str">"volume"</span> <span class="syn-attr">min</span>=<span class="syn-str">"0"</span> <span class="syn-attr">max</span>=<span class="syn-str">"100"</span>&gt;</span>
+
+  <span class="syn-comm">&lt;!-- Dropdown Select &amp; Textarea --&gt;</span>
+  <span class="syn-tag">&lt;select <span class="syn-attr">name</span>=<span class="syn-str">"course"</span>&gt;</span>
+    <span class="syn-tag">&lt;option <span class="syn-attr">value</span>=<span class="syn-str">"cs"</span>&gt;</span>Computer Science<span class="syn-tag">&lt;/option&gt;</span>
+    <span class="syn-tag">&lt;option <span class="syn-attr">value</span>=<span class="syn-str">"it"</span>&gt;</span>Information Technology<span class="syn-tag">&lt;/option&gt;</span>
+  <span class="syn-tag">&lt;/select&gt;</span>
+  
+  <span class="syn-tag">&lt;button <span class="syn-attr">type</span>=<span class="syn-str">"submit"</span>&gt;</span>Submit Application<span class="syn-tag">&lt;/button&gt;</span>
+<span class="syn-tag">&lt;/form&gt;</span></div>
+        </div>
+      </section>
+
+      <!-- Topic 15 -->
+      <section class="topic-section" id="semantic-elements">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 15</span>
+          <h2 class="topic-title">Semantic HTML5 Elements</h2>
+        </header>
+        <p>
+          Prior to HTML5, developers built layouts using generic <code>&lt;div id="header"&gt;</code> or <code>&lt;div class="footer"&gt;</code>. HTML5 introduced <strong>Semantic Elements</strong> that explicitly define the purpose of content to browsers, assistive technologies, and search engine crawlers.
+        </p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin: 1.5rem 0;">
+          <div class="feature-box">
+            <h4 class="feature-title"><code>&lt;header&gt;</code></h4>
+            <p class="feature-desc">Introductory content, logos, site headings, or main navigation menus.</p>
+          </div>
+          <div class="feature-box">
+            <h4 class="feature-title"><code>&lt;nav&gt;</code></h4>
+            <p class="feature-desc">Section of a page containing navigation links to other pages or document sections.</p>
+          </div>
+          <div class="feature-box">
+            <h4 class="feature-title"><code>&lt;main&gt;</code></h4>
+            <p class="feature-desc">The dominant, unique central content of the document. Only one allowed per page.</p>
+          </div>
+          <div class="feature-box">
+            <h4 class="feature-title"><code>&lt;article&gt;</code></h4>
+            <p class="feature-desc">Self-contained composition that is independently reusable (e.g., blog post, news item).</p>
+          </div>
+          <div class="feature-box">
+            <h4 class="feature-title"><code>&lt;section&gt;</code></h4>
+            <p class="feature-desc">Thematic grouping of content, typically with its own heading element.</p>
+          </div>
+          <div class="feature-box">
+            <h4 class="feature-title"><code>&lt;aside&gt;</code></h4>
+            <p class="feature-desc">Content tangentially related to the main content (e.g., sidebars, callout boxes).</p>
+          </div>
+          <div class="feature-box">
+            <h4 class="feature-title"><code>&lt;footer&gt;</code></h4>
+            <p class="feature-desc">Authorship credits, copyright data, privacy policy links, or sitemaps.</p>
+          </div>
+          <div class="feature-box">
+            <h4 class="feature-title"><code>&lt;figure&gt; &amp; &lt;figcaption&gt;</code></h4>
+            <p class="feature-desc">Encapsulates diagrams, code snippets, or photos alongside an explanatory caption.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 16 -->
+      <section class="topic-section" id="audio-video">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 16</span>
+          <h2 class="topic-title">Audio and Video Multimedia</h2>
+        </header>
+        <p>
+          HTML5 eliminated the requirement for proprietary plugins such as Adobe Flash by introducing standard native multimedia containers:
+        </p>
+
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">HTML5 Video and Audio Embedding</span>
+            <span class="code-lang-badge">HTML5</span>
+          </div>
+          <div class="code-block"><span class="syn-comm">&lt;!-- Video Player with Multiple Source Fallbacks --&gt;</span>
+<span class="syn-tag">&lt;video <span class="syn-attr">controls</span> <span class="syn-attr">width</span>=<span class="syn-str">"640"</span> <span class="syn-attr">poster</span>=<span class="syn-str">"thumbnail.jpg"</span> <span class="syn-attr">preload</span>=<span class="syn-str">"metadata"</span>&gt;</span>
+  <span class="syn-tag">&lt;source <span class="syn-attr">src</span>=<span class="syn-str">"lecture.mp4"</span> <span class="syn-attr">type</span>=<span class="syn-str">"video/mp4"</span>&gt;</span>
+  <span class="syn-tag">&lt;source <span class="syn-attr">src</span>=<span class="syn-str">"lecture.webm"</span> <span class="syn-attr">type</span>=<span class="syn-str">"video/webm"</span>&gt;</span>
+  <span class="syn-tag">&lt;p&gt;</span>Your browser does not support HTML5 video.<span class="syn-tag">&lt;/p&gt;</span>
+<span class="syn-tag">&lt;/video&gt;</span>
+
+<span class="syn-comm">&lt;!-- Audio Player --&gt;</span>
+<span class="syn-tag">&lt;audio <span class="syn-attr">controls</span>&gt;</span>
+  <span class="syn-tag">&lt;source <span class="syn-attr">src</span>=<span class="syn-str">"audio.mp3"</span> <span class="syn-attr">type</span>=<span class="syn-str">"audio/mpeg"</span>&gt;</span>
+  <span class="syn-tag">&lt;p&gt;</span>Your browser does not support HTML5 audio.<span class="syn-tag">&lt;/p&gt;</span>
+<span class="syn-tag">&lt;/audio&gt;</span></div>
+        </div>
+      </section>
+
+      <!-- Topic 17 -->
+      <section class="topic-section" id="iframes">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 17</span>
+          <h2 class="topic-title">Iframes &amp; Embedded Contexts</h2>
+        </header>
+        <p>
+          The <code>&lt;iframe&gt;</code> (inline frame) element embeds an entirely separate HTML document within the current web page.
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Secure Iframe Embedding</span>
+            <span class="code-lang-badge">HTML</span>
+          </div>
+          <div class="code-block"><span class="syn-tag">&lt;iframe <span class="syn-attr">src</span>=<span class="syn-str">"https://maps.google.com/embed?..."</span> 
+        <span class="syn-attr">width</span>=<span class="syn-str">"600"</span> <span class="syn-attr">height</span>=<span class="syn-str">"450"</span> 
+        <span class="syn-attr">loading</span>=<span class="syn-str">"lazy"</span> 
+        <span class="syn-attr">sandbox</span>=<span class="syn-str">"allow-scripts allow-same-origin"</span> 
+        <span class="syn-attr">title</span>=<span class="syn-str">"Campus Map Location"</span>&gt;</span>
+<span class="syn-tag">&lt;/iframe&gt;</span></div>
+        </div>
+        <p>
+          The <code>sandbox</code> attribute restricts the embedded iframe's capabilities (disabling popups, script execution, or form submission unless explicitly permitted).
+        </p>
+      </section>
+
+      <!-- Topic 18 -->
+      <section class="topic-section" id="entities">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 18</span>
+          <h2 class="topic-title">HTML Entities &amp; Special Characters</h2>
+        </header>
+        <p>
+          Because reserved characters like <code>&lt;</code> and <code>&gt;</code> are used in HTML tags, they must be represented using <strong>character entity references</strong> to display literally:
+        </p>
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th>Character</th>
+                <th>Entity Name</th>
+                <th>Entity Number</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>&lt;</code></td>
+                <td><code>&amp;lt;</code></td>
+                <td><code>&amp;#60;</code></td>
+                <td>Less Than (avoids tag conflict)</td>
+              </tr>
+              <tr>
+                <td><code>&gt;</code></td>
+                <td><code>&amp;gt;</code></td>
+                <td><code>&amp;#62;</code></td>
+                <td>Greater Than</td>
+              </tr>
+              <tr>
+                <td><code>&amp;</code></td>
+                <td><code>&amp;amp;</code></td>
+                <td><code>&amp;#38;</code></td>
+                <td>Ampersand</td>
+              </tr>
+              <tr>
+                <td><code>&quot;</code></td>
+                <td><code>&amp;quot;</code></td>
+                <td><code>&amp;#34;</code></td>
+                <td>Double Quotation Mark</td>
+              </tr>
+              <tr>
+                <td>&copy;</td>
+                <td><code>&amp;copy;</code></td>
+                <td><code>&amp;#169;</code></td>
+                <td>Copyright Symbol</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td><code>&amp;nbsp;</code></td>
+                <td><code>&amp;#160;</code></td>
+                <td>Non-breaking Space</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Topic 19 -->
+      <section class="topic-section" id="practical-example">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 19</span>
+          <h2 class="topic-title">Complete Practical HTML5 Page Example</h2>
+        </header>
+        <p>
+          The following fully functional template ties together semantic tags, forms, media, tables, and structured markup:
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">comprehensive-semantic-portal.html</span>
+            <span class="code-lang-badge">HTML5</span>
+          </div>
+          <div class="code-block"><span class="syn-tag">&lt;!DOCTYPE <span class="syn-attr">html</span>&gt;</span>
+<span class="syn-tag">&lt;html <span class="syn-attr">lang</span>=<span class="syn-str">"en"</span>&gt;</span>
+<span class="syn-tag">&lt;head&gt;</span>
+  <span class="syn-tag">&lt;meta <span class="syn-attr">charset</span>=<span class="syn-str">"UTF-8"</span>&gt;</span>
+  <span class="syn-tag">&lt;meta <span class="syn-attr">name</span>=<span class="syn-str">"viewport"</span> <span class="syn-attr">content</span>=<span class="syn-str">"width=device-width, initial-scale=1.0"</span>&gt;</span>
+  <span class="syn-tag">&lt;title&gt;</span>Academic Portal - Web Tech<span class="syn-tag">&lt;/title&gt;</span>
+<span class="syn-tag">&lt;/head&gt;</span>
+<span class="syn-tag">&lt;body&gt;</span>
+  <span class="syn-tag">&lt;header&gt;</span>
+    <span class="syn-tag">&lt;h1&gt;</span>Web Engineering Department<span class="syn-tag">&lt;/h1&gt;</span>
+    <span class="syn-tag">&lt;nav&gt;</span>
+      <span class="syn-tag">&lt;a <span class="syn-attr">href</span>=<span class="syn-str">"#courses"</span>&gt;</span>Courses<span class="syn-tag">&lt;/a&gt;</span> | <span class="syn-tag">&lt;a <span class="syn-attr">href</span>=<span class="syn-str">"#register"</span>&gt;</span>Register<span class="syn-tag">&lt;/a&gt;</span>
+    <span class="syn-tag">&lt;/nav&gt;</span>
+  <span class="syn-tag">&lt;/header&gt;</span>
+
+  <span class="syn-tag">&lt;main&gt;</span>
+    <span class="syn-tag">&lt;section <span class="syn-attr">id</span>=<span class="syn-str">"courses"</span>&gt;</span>
+      <span class="syn-tag">&lt;h2&gt;</span>Course Modules<span class="syn-tag">&lt;/h2&gt;</span>
+      <span class="syn-tag">&lt;table <span class="syn-attr">border</span>=<span class="syn-str">"1"</span>&gt;</span>
+        <span class="syn-tag">&lt;tr&gt;&lt;th&gt;</span>Unit<span class="syn-tag">&lt;/th&gt;&lt;th&gt;</span>Subject<span class="syn-tag">&lt;/th&gt;&lt;/tr&gt;</span>
+        <span class="syn-tag">&lt;tr&gt;&lt;td&gt;</span>Unit 1<span class="syn-tag">&lt;/td&gt;&lt;td&gt;</span>Internet Fundamentals<span class="syn-tag">&lt;/td&gt;&lt;/tr&gt;</span>
+        <span class="syn-tag">&lt;tr&gt;&lt;td&gt;</span>Unit 2<span class="syn-tag">&lt;/td&gt;&lt;td&gt;</span>HTML5 Semantics<span class="syn-tag">&lt;/td&gt;&lt;/tr&gt;</span>
+      <span class="syn-tag">&lt;/table&gt;</span>
+    <span class="syn-tag">&lt;/section&gt;</span>
+
+    <span class="syn-tag">&lt;section <span class="syn-attr">id</span>=<span class="syn-str">"register"</span>&gt;</span>
+      <span class="syn-tag">&lt;h2&gt;</span>Student Enrollment<span class="syn-tag">&lt;/h2&gt;</span>
+      <span class="syn-tag">&lt;form <span class="syn-attr">action</span>=<span class="syn-str">"/enroll"</span> <span class="syn-attr">method</span>=<span class="syn-str">"POST"</span>&gt;</span>
+        <span class="syn-tag">&lt;label <span class="syn-attr">for</span>=<span class="syn-str">"name"</span>&gt;</span>Name:<span class="syn-tag">&lt;/label&gt;</span>
+        <span class="syn-tag">&lt;input <span class="syn-attr">type</span>=<span class="syn-str">"text"</span> <span class="syn-attr">id</span>=<span class="syn-str">"name"</span> <span class="syn-attr">name</span>=<span class="syn-str">"name"</span> <span class="syn-attr">required</span>&gt;</span>
+        <span class="syn-tag">&lt;button <span class="syn-attr">type</span>=<span class="syn-str">"submit"</span>&gt;</span>Enroll Now<span class="syn-tag">&lt;/button&gt;</span>
+      <span class="syn-tag">&lt;/form&gt;</span>
+    <span class="syn-tag">&lt;/section&gt;</span>
+  <span class="syn-tag">&lt;/main&gt;</span>
+
+  <span class="syn-tag">&lt;footer&gt;</span>
+    <span class="syn-tag">&lt;p&gt;</span>&amp;copy; 2026 Academic Project by Altaf Alam.<span class="syn-tag">&lt;/p&gt;</span>
+  <span class="syn-tag">&lt;/footer&gt;</span>
+<span class="syn-tag">&lt;/body&gt;</span>
+<span class="syn-tag">&lt;/html&gt;</span></div>
+        </div>
+      </section>
+
+      <!-- Unit Summary -->
+      <div class="summary-card">
+        <h3 class="summary-title"><span>📌</span> Unit 2: Quick Revision &amp; Exam Checklist</h3>
+        <ul class="summary-list">
+          <li class="summary-item"><span class="summary-check">&check;</span> Explain the role of <code>&lt;!DOCTYPE html&gt;</code> and Standards Mode.</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Distinguish semantic elements (<code>&lt;header&gt;</code>, <code>&lt;article&gt;</code>) from generic wrappers (<code>&lt;div&gt;</code>, <code>&lt;span&gt;</code>).</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Contrast <code>GET</code> (visible query params) vs <code>POST</code> (request body payload).</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Write table markup with <code>colspan</code> and <code>rowspan</code>.</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> List 6 modern HTML5 input types (<code>email</code>, <code>number</code>, <code>date</code>, <code>color</code>, <code>range</code>, <code>tel</code>).</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Understand accessibility benefits of the <code>alt</code> attribute.</li>
+        </ul>
+      </div>
+
+      <!-- Unit Pagination Navigation -->
+      <nav class="unit-pagination" aria-label="Unit Navigation">
+        <a href="unit1.html" class="pag-card">
+          <span class="pag-label">Previous Module</span>
+          <span class="pag-title">&larr; Unit 1: Internet Fundamentals</span>
+        </a>
+        <a href="index.html" class="pag-card pag-home">
+          <span class="pag-label">Course Hub</span>
+          <span class="pag-title">Home Portal 🏠</span>
+        </a>
+        <a href="unit3.html" class="pag-card" style="text-align: right;">
+          <span class="pag-label">Next Module</span>
+          <span class="pag-title">Unit 3: CSS3 &amp; Styling &rarr;</span>
+        </a>
+      </nav>
+
+    </div>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>WEB TECHNOLOGY</h3>
+          <p class="footer-desc">
+            An exhaustive 5-unit educational resource engineered for academic excellence, technical mastery, and semester examination readiness.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Course Units</h4>
+          <ul class="footer-links">
+            <li><a href="unit1.html">Unit 1: Internet Fundamentals</a></li>
+            <li><a href="unit2.html">Unit 2: HTML5 Structure</a></li>
+            <li><a href="unit3.html">Unit 3: CSS3 Styling</a></li>
+            <li><a href="unit4.html">Unit 4: JavaScript &amp; DOM</a></li>
+            <li><a href="unit5.html">Unit 5: Backend &amp; Security</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Unit 2 Topics</h4>
+          <ul class="footer-links">
+            <li><a href="#doc-structure">HTML Structure</a></li>
+            <li><a href="#semantic-elements">Semantic Tags</a></li>
+            <li><a href="#forms">Forms &amp; Inputs</a></li>
+            <li><a href="#tables">Data Tables</a></li>
+            <li><a href="#audio-video">Multimedia Tags</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Credits</h4>
+          <p style="font-size: 0.85rem; color: #94a3b8; line-height: 1.6;">
+            Created by <strong style="color: var(--cyan-light);">Altaf Alam</strong><br>
+            Designed &amp; Developed with AI Assistance
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-credit-text">
+          Web Technology – Academic Project | Created by <strong>Altaf Alam</strong>
+        </p>
+        <p class="footer-ai-text">
+          Designed &amp; Developed with AI Assistance
+        </p>
+        <p class="footer-copy">
+          &copy; 2026 Altaf Alam. Suitable for College Coursework &amp; Project Evaluation. Built with Pure HTML5 &amp; CSS3.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

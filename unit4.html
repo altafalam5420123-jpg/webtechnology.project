@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 4: JavaScript & Client-Side Programming - Comprehensive university syllabus notes on ECMAScript, variables, functions, DOM manipulation, events, form validation, and JSON.">
+  <title>Unit 4: JavaScript &amp; Client-Side Programming | Web Technology</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Creator Bar -->
+  <aside class="creator-banner" aria-label="Project Credits">
+    <div class="creator-banner-inner">
+      <span class="badge-pill">Academic Project</span>
+      <span class="creator-name">Created by <strong>Altaf Alam</strong></span>
+      <span class="creator-sep">•</span>
+      <span class="creator-credit">Designed &amp; Developed with AI Assistance</span>
+    </div>
+  </aside>
+
+  <!-- Main Navigation Header -->
+  <header class="main-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Web Technology Home">
+        <div class="logo-badge">&lt;/&gt;</div>
+        <div class="brand-text">
+          <span>WEB TECHNOLOGY</span>
+          <span class="brand-subtitle">5-Unit Curriculum Portal</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#units" class="nav-link">All Units</a></li>
+          <li><a href="unit1.html" class="nav-link">Unit 1</a></li>
+          <li><a href="unit2.html" class="nav-link">Unit 2</a></li>
+          <li><a href="unit3.html" class="nav-link">Unit 3</a></li>
+          <li><a href="unit4.html" class="nav-link active">Unit 4</a></li>
+          <li><a href="unit5.html" class="nav-link">Unit 5</a></li>
+          <li><a href="unit5.html" class="nav-btn-highlight">Next: Unit 5 &rarr;</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Unit Hero Header -->
+    <section class="unit-hero">
+      <div class="container">
+        <div class="unit-hero-top">
+          <span class="unit-pill pill-4">Unit 04</span>
+          <span class="topic-tag">Client-Side Logic &amp; DOM Scripting</span>
+        </div>
+        <h1 class="unit-hero-title">JavaScript &amp; Client-Side Programming</h1>
+        <p class="unit-hero-intro">
+          JavaScript breathes dynamic life and computational intelligence into static web documents. This unit explores modern ECMAScript syntax, data types, scoping rules, DOM tree manipulation, event listener cycles, input validation, and JSON exchange.
+        </p>
+        <div class="unit-meta-row">
+          <div class="unit-meta-item"><span>📖</span> <strong>19 Major Topics</strong></div>
+          <div class="unit-meta-item"><span>⏱️</span> <strong>Estimated Study:</strong> 60 Mins</div>
+          <div class="unit-meta-item"><span>🎯</span> <strong>Key Focus:</strong> DOM API, Event Bubbling, Form Validation &amp; JSON</div>
+        </div>
+
+        <!-- Table of Contents -->
+        <nav class="toc-card" aria-label="Table of Contents">
+          <div class="toc-header">
+            <span>📑</span> Table of Contents (Direct Topic Jump)
+          </div>
+          <ul class="toc-grid">
+            <li class="toc-item"><a href="#intro-js"><span class="toc-num">01.</span> Introduction to JavaScript</a></li>
+            <li class="toc-item"><a href="#features-js"><span class="toc-num">02.</span> Features of JavaScript</a></li>
+            <li class="toc-item"><a href="#js-vs-java"><span class="toc-num">03.</span> JavaScript vs Java Comparison</a></li>
+            <li class="toc-item"><a href="#adding-js"><span class="toc-num">04.</span> Adding JavaScript to HTML</a></li>
+            <li class="toc-item"><a href="#variables"><span class="toc-num">05.</span> Variables (var, let, const)</a></li>
+            <li class="toc-item"><a href="#data-types"><span class="toc-num">06.</span> Primitive &amp; Reference Data Types</a></li>
+            <li class="toc-item"><a href="#operators"><span class="toc-num">07.</span> Operators (== vs ===)</a></li>
+            <li class="toc-item"><a href="#conditionals"><span class="toc-num">08.</span> Conditional Control Flow</a></li>
+            <li class="toc-item"><a href="#loops"><span class="toc-num">09.</span> Loops &amp; Iteration</a></li>
+            <li class="toc-item"><a href="#functions"><span class="toc-num">10.</span> Functions &amp; Arrow Syntax</a></li>
+            <li class="toc-item"><a href="#arrays"><span class="toc-num">11.</span> Arrays &amp; Higher-Order Methods</a></li>
+            <li class="toc-item"><a href="#objects"><span class="toc-num">12.</span> Objects &amp; Key-Value Pairs</a></li>
+            <li class="toc-item"><a href="#dom-intro"><span class="toc-num">13.</span> The Document Object Model (DOM)</a></li>
+            <li class="toc-item"><a href="#dom-manipulation"><span class="toc-num">14.</span> DOM Selection &amp; Manipulation</a></li>
+            <li class="toc-item"><a href="#events"><span class="toc-num">15.</span> Event Handling &amp; Propagation</a></li>
+            <li class="toc-item"><a href="#form-validation"><span class="toc-num">16.</span> Client-Side Form Validation</a></li>
+            <li class="toc-item"><a href="#json"><span class="toc-num">17.</span> Introduction to JSON</a></li>
+            <li class="toc-item"><a href="#error-handling"><span class="toc-num">18.</span> Error Handling (try/catch)</a></li>
+            <li class="toc-item"><a href="#practical-examples"><span class="toc-num">19.</span> Practical JavaScript Examples</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Content Sections -->
+    <div class="unit-content container">
+
+      <!-- Topic 1 -->
+      <section class="topic-section" id="intro-js">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 01</span>
+          <h2 class="topic-title">Introduction to JavaScript</h2>
+        </header>
+        <p>
+          <strong>JavaScript (JS)</strong> is a high-level, interpreted (Just-In-Time compiled), multi-paradigm programming language conforming to the ECMAScript specification. Alongside HTML and CSS, it forms the core triad of World Wide Web technologies.
+        </p>
+        <p>
+          Created in 1995 by Brendan Eich in just 10 days at Netscape Communications, JavaScript enables interactive user interfaces, dynamic content updates without page reloading (AJAX), game rendering, and server-side runtimes (Node.js).
+        </p>
+      </section>
+
+      <!-- Topic 2 -->
+      <section class="topic-section" id="features-js">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 02</span>
+          <h2 class="topic-title">Core Features of JavaScript</h2>
+        </header>
+        <ul style="margin-left: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong>Lightweight &amp; Interpreted:</strong> Does not require pre-compilation into bytecode; modern engines (V8, SpiderMonkey) execute JIT compilation on the fly.</li>
+          <li><strong>Dynamically Typed:</strong> Variable types are inferred automatically at runtime rather than explicitly declared.</li>
+          <li><strong>Single-Threaded with Event Loop:</strong> Uses a single main call stack paired with an asynchronous event loop to handle non-blocking operations without multi-threading lock contention.</li>
+          <li><strong>First-Class Functions:</strong> Functions are treated as first-class citizens: they can be assigned to variables, passed as arguments, and returned from other functions.</li>
+          <li><strong>Prototype-Based Object Orientation:</strong> Objects inherit properties and methods directly from prototype objects rather than classical class blueprints.</li>
+        </ul>
+      </section>
+
+      <!-- Topic 3 -->
+      <section class="topic-section" id="js-vs-java">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 03</span>
+          <h2 class="topic-title">JavaScript vs Java (Debunking the Confusion)</h2>
+        </header>
+        <p>
+          A frequent university viva and theory exam question concerns the relationship between Java and JavaScript. Aside from superficial marketing naming in 1995, the two languages are entirely distinct.
+        </p>
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th>Feature / Dimension</th>
+                <th>JavaScript</th>
+                <th>Java</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Origin &amp; Creator</strong></td>
+                <td>Created by Brendan Eich at Netscape (1995).</td>
+                <td>Created by James Gosling at Sun Microsystems (1995).</td>
+              </tr>
+              <tr>
+                <td><strong>Execution Environment</strong></td>
+                <td>Executes primarily in web browsers (V8, JavaScriptCore) &amp; Node.js.</td>
+                <td>Executes on the Java Virtual Machine (JVM).</td>
+              </tr>
+              <tr>
+                <td><strong>Typing Paradigm</strong></td>
+                <td>Dynamically &amp; weakly typed.</td>
+                <td>Statically &amp; strongly typed (strict compile-time type checks).</td>
+              </tr>
+              <tr>
+                <td><strong>Compilation Model</strong></td>
+                <td>Interpreted / JIT compiled.</td>
+                <td>Compiled to <code>.class</code> bytecode, then interpreted/JIT by JVM.</td>
+              </tr>
+              <tr>
+                <td><strong>Object Model</strong></td>
+                <td>Prototype-based inheritance.</td>
+                <td>Strict Class-based object-oriented programming.</td>
+              </tr>
+              <tr>
+                <td><strong>Concurrency</strong></td>
+                <td>Single-threaded event loop with non-blocking I/O.</td>
+                <td>Multi-threaded with thread pools and memory synchronization.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Topic 4 -->
+      <section class="topic-section" id="adding-js">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 04</span>
+          <h2 class="topic-title">Adding JavaScript to HTML</h2>
+        </header>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Three Script Inclusion Techniques</span>
+            <span class="code-lang-badge">HTML</span>
+          </div>
+          <div class="code-block"><span class="syn-comm">&lt;!-- 1. Inline Event Handler (Discouraged) --&gt;</span>
+<span class="syn-tag">&lt;button <span class="syn-attr">onclick</span>=<span class="syn-str">"alert('Clicked!')"</span>&gt;</span>Click<span class="syn-tag">&lt;/button&gt;</span>
+
+<span class="syn-comm">&lt;!-- 2. Internal Script Tag --&gt;</span>
+<span class="syn-tag">&lt;script&gt;</span>
+  console.log("Internal script executed");
+<span class="syn-tag">&lt;/script&gt;</span>
+
+<span class="syn-comm">&lt;!-- 3. External Script with defer (Recommended) --&gt;</span>
+<span class="syn-tag">&lt;script <span class="syn-attr">src</span>=<span class="syn-str">"app.js"</span> <span class="syn-attr">defer</span>&gt;&lt;/script&gt;</span></div>
+        </div>
+        <div class="callout callout-exam">
+          <div class="callout-icon">📝</div>
+          <div class="callout-body">
+            <h4 class="callout-title">defer vs async Attributes</h4>
+            <p><strong><code>async</code>:</strong> Downloads in background; executes the moment it finishes downloading (can interrupt HTML parsing and executes in arbitrary order). Good for independent analytics.<br>
+            <strong><code>defer</code>:</strong> Downloads in background; waits until HTML parsing is 100% complete before executing in exact document order. <em>Best practice for application scripts.</em></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 5 -->
+      <section class="topic-section" id="variables">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 05</span>
+          <h2 class="topic-title">Variables: var, let, and const</h2>
+        </header>
+        <p>
+          Modern ES6 introduced <code>let</code> and <code>const</code> to solve fundamental scoping defects in legacy <code>var</code>:
+        </p>
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th>Keyword</th>
+                <th>Scope</th>
+                <th>Re-assignable?</th>
+                <th>Hoisting Behavior</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>var</code></td>
+                <td>Function scope (ignores block <code>{}</code> boundaries)</td>
+                <td>Yes</td>
+                <td>Hoisted to top of scope and initialized with <code>undefined</code>.</td>
+              </tr>
+              <tr>
+                <td><code>let</code></td>
+                <td>Block scope <code>{}</code></td>
+                <td>Yes</td>
+                <td>Hoisted, but in <strong>Temporal Dead Zone (TDZ)</strong> until declared.</td>
+              </tr>
+              <tr>
+                <td><code>const</code></td>
+                <td>Block scope <code>{}</code></td>
+                <td>No (immutable binding)</td>
+                <td>Hoisted, in TDZ; must be initialized at declaration.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Topic 6 -->
+      <section class="topic-section" id="data-types">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 06</span>
+          <h2 class="topic-title">Primitive &amp; Reference Data Types</h2>
+        </header>
+        <p>
+          JavaScript values are divided into two categories:
+        </p>
+        <ul style="margin-left: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong>Primitive Types (Passed by value, immutable):</strong>
+            <code>Number</code>, <code>String</code>, <code>Boolean</code>, <code>Undefined</code>, <code>Null</code>, <code>BigInt</code>, <code>Symbol</code>.
+          </li>
+          <li><strong>Reference Types (Passed by memory pointer reference):</strong>
+            <code>Object</code>, <code>Array</code>, <code>Function</code>, <code>Date</code>, <code>RegExp</code>.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Topic 7 -->
+      <section class="topic-section" id="operators">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 07</span>
+          <h2 class="topic-title">Operators &amp; Strict Equality (== vs ===)</h2>
+        </header>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Equality Comparison Comparison</span>
+            <span class="code-lang-badge">JavaScript</span>
+          </div>
+          <div class="code-block"><span class="syn-comm">// 1. Loose Equality (==) Performs Implicit Type Coercion</span>
+console.log(<span class="syn-num">5</span> == <span class="syn-str">"5"</span>);         <span class="syn-comm">// true  (string coerced to number)</span>
+console.log(<span class="syn-val">false</span> == <span class="syn-num">0</span>);       <span class="syn-comm">// true  (boolean coerced to 0)</span>
+
+<span class="syn-comm">// 2. Strict Equality (===) Checks Value AND Data Type</span>
+console.log(<span class="syn-num">5</span> === <span class="syn-str">"5"</span>);        <span class="syn-comm">// false (Number !== String)</span>
+console.log(<span class="syn-val">false</span> === <span class="syn-num">0</span>);      <span class="syn-comm">// false (Boolean !== Number)</span></div>
+        </div>
+      </section>
+
+      <!-- Topic 8 & 9 -->
+      <section class="topic-section" id="conditionals">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 08 &amp; 09</span>
+          <h2 class="topic-title">Conditional Statements &amp; Loops</h2>
+        </header>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Control Flow Constructs</span>
+            <span class="code-lang-badge">JavaScript</span>
+          </div>
+          <div class="code-block"><span class="syn-comm">// If-Else Conditional</span>
+<span class="syn-kw">const</span> score = <span class="syn-num">85</span>;
+<span class="syn-kw">if</span> (score &gt;= <span class="syn-num">90</span>) {
+  console.log(<span class="syn-str">"Grade: A"</span>);
+} <span class="syn-kw">else if</span> (score &gt;= <span class="syn-num">75</span>) {
+  console.log(<span class="syn-str">"Grade: B"</span>);
+} <span class="syn-kw">else</span> {
+  console.log(<span class="syn-str">"Grade: C"</span>);
+}
+
+<span class="syn-comm">// Modern for...of Loop (Iterating values)</span>
+<span class="syn-kw">const</span> units = [<span class="syn-str">"Unit 1"</span>, <span class="syn-str">"Unit 2"</span>, <span class="syn-str">"Unit 3"</span>];
+<span class="syn-kw">for</span> (<span class="syn-kw">const</span> unit <span class="syn-kw">of</span> units) {
+  console.log(<span class="syn-str">"Studying: "</span> + unit);
+}</div>
+        </div>
+      </section>
+
+      <!-- Topic 10 -->
+      <section class="topic-section" id="functions">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 10</span>
+          <h2 class="topic-title">Functions &amp; ES6 Arrow Syntax</h2>
+        </header>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Function Declaration vs Arrow Function</span>
+            <span class="code-lang-badge">JavaScript</span>
+          </div>
+          <div class="code-block"><span class="syn-comm">// 1. Standard Function Declaration</span>
+<span class="syn-kw">function</span> <span class="syn-func">calculateArea</span>(width, height = <span class="syn-num">10</span>) {
+  <span class="syn-kw">return</span> width * height;
+}
+
+<span class="syn-comm">// 2. ES6 Arrow Function (Concise syntax, lexical 'this' binding)</span>
+<span class="syn-kw">const</span> <span class="syn-func">multiply</span> = (a, b) =&gt; a * b;
+
+console.log(<span class="syn-func">calculateArea</span>(<span class="syn-num">5</span>, <span class="syn-num">4</span>));  <span class="syn-comm">// 20</span>
+console.log(<span class="syn-func">multiply</span>(<span class="syn-num">6</span>, <span class="syn-num">7</span>));       <span class="syn-comm">// 42</span></div>
+        </div>
+      </section>
+
+      <!-- Topic 11 -->
+      <section class="topic-section" id="arrays">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 11</span>
+          <h2 class="topic-title">Arrays &amp; Higher-Order Methods</h2>
+        </header>
+        <p>
+          JavaScript arrays are list-like objects equipped with powerful functional transformation methods:
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Array Methods: map, filter, reduce</span>
+            <span class="code-lang-badge">JavaScript</span>
+          </div>
+          <div class="code-block"><span class="syn-kw">const</span> marks = [<span class="syn-num">45</span>, <span class="syn-num">80</span>, <span class="syn-num">92</span>, <span class="syn-num">35</span>, <span class="syn-num">76</span>];
+
+<span class="syn-comm">// Filter: Only passing marks (&gt;= 50)</span>
+<span class="syn-kw">const</span> passed = marks.<span class="syn-func">filter</span>(m =&gt; m &gt;= <span class="syn-num">50</span>);  <span class="syn-comm">// [80, 92, 76]</span>
+
+<span class="syn-comm">// Map: Add 5 grace marks</span>
+<span class="syn-kw">const</span> adjusted = marks.<span class="syn-func">map</span>(m =&gt; m + <span class="syn-num">5</span>);
+
+<span class="syn-comm">// Reduce: Calculate class total</span>
+<span class="syn-kw">const</span> total = marks.<span class="syn-func">reduce</span>((acc, curr) =&gt; acc + curr, <span class="syn-num">0</span>);</div>
+        </div>
+      </section>
+
+      <!-- Topic 12 -->
+      <section class="topic-section" id="objects">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 12</span>
+          <h2 class="topic-title">Objects &amp; Data Modeling</h2>
+        </header>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Object Literal and Methods</span>
+            <span class="code-lang-badge">JavaScript</span>
+          </div>
+          <div class="code-block"><span class="syn-kw">const</span> student = {
+  name: <span class="syn-str">"Altaf Alam"</span>,
+  rollNo: <span class="syn-num">101</span>,
+  enrolled: <span class="syn-val">true</span>,
+  subjects: [<span class="syn-str">"HTML5"</span>, <span class="syn-str">"CSS3"</span>, <span class="syn-str">"JavaScript"</span>],
+  <span class="syn-func">getSummary</span>: <span class="syn-kw">function</span>() {
+    <span class="syn-kw">return</span> <span class="syn-str">`${<span class="syn-kw">this</span>.name} is enrolled in ${<span class="syn-kw">this</span>.subjects.length} units.`</span>;
+  }
+};
+
+console.log(student.name);              <span class="syn-comm">// Dot notation: "Altaf Alam"</span>
+console.log(student[<span class="syn-str">"rollNo"</span>]);         <span class="syn-comm">// Bracket notation: 101</span>
+console.log(student.<span class="syn-func">getSummary</span>());      <span class="syn-comm">// Invokes method</span></div>
+        </div>
+      </section>
+
+      <!-- Topic 13 & 14 -->
+      <section class="topic-section" id="dom-intro">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 13 &amp; 14</span>
+          <h2 class="topic-title">The DOM &amp; DOM Manipulation</h2>
+        </header>
+        <p>
+          The <strong>Document Object Model (DOM)</strong> is an object-oriented programming interface representing the HTML document as a hierarchical node tree. JavaScript accesses the tree through the global <code>document</code> object.
+        </p>
+
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">DOM Selection and Node Updates</span>
+            <span class="code-lang-badge">JavaScript</span>
+          </div>
+          <div class="code-block"><span class="syn-comm">// 1. Element Selection</span>
+<span class="syn-kw">const</span> header = document.<span class="syn-func">getElementById</span>(<span class="syn-str">"main-header"</span>);
+<span class="syn-kw">const</span> firstCard = document.<span class="syn-func">querySelector</span>(<span class="syn-str">".unit-card"</span>);
+<span class="syn-kw">const</span> allCards = document.<span class="syn-func">querySelectorAll</span>(<span class="syn-str">".unit-card"</span>);
+
+<span class="syn-comm">// 2. Modifying Content &amp; Attributes</span>
+header.textContent = <span class="syn-str">"Web Technology - Revised Edition"</span>;
+firstCard.<span class="syn-func">setAttribute</span>(<span class="syn-str">"data-active"</span>, <span class="syn-str">"true"</span>);
+
+<span class="syn-comm">// 3. Modifying CSS Classes</span>
+firstCard.classList.<span class="syn-func">add</span>(<span class="syn-str">"highlighted-unit"</span>);
+firstCard.classList.<span class="syn-func">remove</span>(<span class="syn-str">"inactive"</span>);
+
+<span class="syn-comm">// 4. Creating &amp; Appending Dynamic Elements</span>
+<span class="syn-kw">const</span> newTag = document.<span class="syn-func">createElement</span>(<span class="syn-str">"span"</span>);
+newTag.className = <span class="syn-str">"badge-pill"</span>;
+newTag.textContent = <span class="syn-str">"Updated 2026"</span>;
+header.<span class="syn-func">appendChild</span>(newTag);</div>
+        </div>
+      </section>
+
+      <!-- Topic 15 -->
+      <section class="topic-section" id="events">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 15</span>
+          <h2 class="topic-title">Event Handling &amp; Propagation (Bubbling vs Capturing)</h2>
+        </header>
+        <p>
+          Events are actions or occurrences that happen in the system you are programming (clicks, keypresses, form submissions, window resizes).
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">addEventListener &amp; event.preventDefault()</span>
+            <span class="code-lang-badge">JavaScript</span>
+          </div>
+          <div class="code-block"><span class="syn-kw">const</span> submitBtn = document.<span class="syn-func">querySelector</span>(<span class="syn-str">"#btn-submit"</span>);
+
+submitBtn.<span class="syn-func">addEventListener</span>(<span class="syn-str">"click"</span>, (event) =&gt; {
+  event.<span class="syn-func">preventDefault</span>(); <span class="syn-comm">// Prevents default browser form submission</span>
+  console.log(<span class="syn-str">"Button clicked target:"</span>, event.target);
+});</div>
+        </div>
+        <div class="callout callout-exam">
+          <div class="callout-icon">📝</div>
+          <div class="callout-body">
+            <h4 class="callout-title">Event Bubbling vs Capturing</h4>
+            <p><strong>Capturing Phase:</strong> Event trickles down from the window &rarr; document &rarr; html &rarr; body to the target element.<br>
+            <strong>Bubbling Phase (Default):</strong> Once triggered, the event bubbles upward from the target element through all its parent ancestors to the root window. <code>event.stopPropagation()</code> cancels the bubbling traversal.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 16 -->
+      <section class="topic-section" id="form-validation">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 16</span>
+          <h2 class="topic-title">Client-Side Form Validation</h2>
+        </header>
+        <p>
+          Client-side validation verifies user input formatting before submitting payload packets across the network, providing instant UX feedback.
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Form Validation Script</span>
+            <span class="code-lang-badge">JavaScript</span>
+          </div>
+          <div class="code-block"><span class="syn-kw">function</span> <span class="syn-func">validateRegistrationForm</span>() {
+  <span class="syn-kw">const</span> name = document.<span class="syn-func">getElementById</span>(<span class="syn-str">"username"</span>).value.<span class="syn-func">trim</span>();
+  <span class="syn-kw">const</span> email = document.<span class="syn-func">getElementById</span>(<span class="syn-str">"email"</span>).value.<span class="syn-func">trim</span>();
+  <span class="syn-kw">const</span> emailRegex = <span class="syn-str">/^[^\s@]+@[^\s@]+\.[^\s@]+$/</span>;
+
+  <span class="syn-kw">if</span> (name.length &lt; <span class="syn-num">3</span>) {
+    alert(<span class="syn-str">"Name must contain at least 3 characters!"</span>);
+    <span class="syn-kw">return</span> <span class="syn-val">false</span>;
+  }
+
+  <span class="syn-kw">if</span> (!emailRegex.<span class="syn-func">test</span>(email)) {
+    alert(<span class="syn-str">"Please provide a valid email address!"</span>);
+    <span class="syn-kw">return</span> <span class="syn-val">false</span>;
+  }
+
+  <span class="syn-kw">return</span> <span class="syn-val">true</span>; <span class="syn-comm">// Validated successfully</span>
+}</div>
+        </div>
+      </section>
+
+      <!-- Topic 17 -->
+      <section class="topic-section" id="json">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 17</span>
+          <h2 class="topic-title">Introduction to JSON (JavaScript Object Notation)</h2>
+        </header>
+        <p>
+          <strong>JSON</strong> is a lightweight, language-independent, human-readable data interchange format used universally for API data transmission between client browsers and backend servers.
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">JSON Serialization &amp; Parsing</span>
+            <span class="code-lang-badge">JavaScript</span>
+          </div>
+          <div class="code-block"><span class="syn-comm">// 1. Converting JavaScript Object to JSON String</span>
+<span class="syn-kw">const</span> userObj = { id: <span class="syn-num">1</span>, name: <span class="syn-str">"Altaf"</span>, role: <span class="syn-str">"Admin"</span> };
+<span class="syn-kw">const</span> jsonPayload = JSON.<span class="syn-func">stringify</span>(userObj);
+console.log(jsonPayload); <span class="syn-comm">// '{"id":1,"name":"Altaf","role":"Admin"}'</span>
+
+<span class="syn-comm">// 2. Parsing Received JSON String back into Object</span>
+<span class="syn-kw">const</span> parsedData = JSON.<span class="syn-func">parse</span>(jsonPayload);
+console.log(parsedData.name); <span class="syn-comm">// "Altaf"</span></div>
+        </div>
+      </section>
+
+      <!-- Topic 18 -->
+      <section class="topic-section" id="error-handling">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 18</span>
+          <h2 class="topic-title">Error Handling (try, catch, finally, throw)</h2>
+        </header>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Exception Handling Mechanism</span>
+            <span class="code-lang-badge">JavaScript</span>
+          </div>
+          <div class="code-block"><span class="syn-kw">try</span> {
+  <span class="syn-kw">const</span> rawInput = <span class="syn-str">"{ malformed json }"</span>;
+  <span class="syn-kw">const</span> result = JSON.<span class="syn-func">parse</span>(rawInput);
+} <span class="syn-kw">catch</span> (error) {
+  console.error(<span class="syn-str">"JSON Parse Error intercepted:"</span>, error.message);
+} <span class="syn-kw">finally</span> {
+  console.log(<span class="syn-str">"Cleanup complete. Executes unconditionally."</span>);
+}</div>
+        </div>
+      </section>
+
+      <!-- Topic 19 -->
+      <section class="topic-section" id="practical-examples">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 19</span>
+          <h2 class="topic-title">Practical JavaScript Examples &amp; Explained Logic</h2>
+        </header>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Interactive Dynamic Counter Pattern</span>
+            <span class="code-lang-badge">JavaScript</span>
+          </div>
+          <div class="code-block"><span class="syn-comm">// Purpose: Increment/Decrement counter with DOM updates</span>
+<span class="syn-kw">let</span> count = <span class="syn-num">0</span>;
+<span class="syn-kw">const</span> display = document.<span class="syn-func">querySelector</span>(<span class="syn-str">"#count-display"</span>);
+
+document.<span class="syn-func">querySelector</span>(<span class="syn-str">"#increment-btn"</span>).<span class="syn-func">addEventListener</span>(<span class="syn-str">"click"</span>, () =&gt; {
+  count++;
+  display.textContent = count;
+  display.style.color = count &gt; <span class="syn-num">0</span> ? <span class="syn-str">"#10b981"</span> : <span class="syn-str">"#cbd5e1"</span>;
+});</div>
+        </div>
+      </section>
+
+      <!-- Unit Summary -->
+      <div class="summary-card">
+        <h3 class="summary-title"><span>📌</span> Unit 4: Quick Revision &amp; Exam Checklist</h3>
+        <ul class="summary-list">
+          <li class="summary-item"><span class="summary-check">&check;</span> Contrast <code>var</code> (function-scoped), <code>let</code> (block-scoped), and <code>const</code>.</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Differentiate <code>==</code> (coercion) from <code>===</code> (strict equality).</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Explain <code>defer</code> vs <code>async</code> script loading attributes.</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Memorize Array methods: <code>map()</code>, <code>filter()</code>, <code>reduce()</code>.</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Explain the Event Bubbling and Capturing lifecycle.</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Convert objects to JSON via <code>JSON.stringify()</code> and vice versa via <code>JSON.parse()</code>.</li>
+        </ul>
+      </div>
+
+      <!-- Unit Pagination Navigation -->
+      <nav class="unit-pagination" aria-label="Unit Navigation">
+        <a href="unit3.html" class="pag-card">
+          <span class="pag-label">Previous Module</span>
+          <span class="pag-title">&larr; Unit 3: CSS3 Styling</span>
+        </a>
+        <a href="index.html" class="pag-card pag-home">
+          <span class="pag-label">Course Hub</span>
+          <span class="pag-title">Home Portal 🏠</span>
+        </a>
+        <a href="unit5.html" class="pag-card" style="text-align: right;">
+          <span class="pag-label">Next Module</span>
+          <span class="pag-title">Unit 5: Backend &amp; Security &rarr;</span>
+        </a>
+      </nav>
+
+    </div>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>WEB TECHNOLOGY</h3>
+          <p class="footer-desc">
+            An exhaustive 5-unit educational resource engineered for academic excellence, technical mastery, and semester examination readiness.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Course Units</h4>
+          <ul class="footer-links">
+            <li><a href="unit1.html">Unit 1: Internet Fundamentals</a></li>
+            <li><a href="unit2.html">Unit 2: HTML5 Structure</a></li>
+            <li><a href="unit3.html">Unit 3: CSS3 Styling</a></li>
+            <li><a href="unit4.html">Unit 4: JavaScript &amp; DOM</a></li>
+            <li><a href="unit5.html">Unit 5: Backend &amp; Security</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Unit 4 Topics</h4>
+          <ul class="footer-links">
+            <li><a href="#variables">Variables &amp; Scope</a></li>
+            <li><a href="#dom-intro">DOM Tree &amp; Nodes</a></li>
+            <li><a href="#events">Event Listeners</a></li>
+            <li><a href="#form-validation">Form Validation</a></li>
+            <li><a href="#json">JSON Parsing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Credits</h4>
+          <p style="font-size: 0.85rem; color: #94a3b8; line-height: 1.6;">
+            Created by <strong style="color: var(--cyan-light);">Altaf Alam</strong><br>
+            Designed &amp; Developed with AI Assistance
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-credit-text">
+          Web Technology – Academic Project | Created by <strong>Altaf Alam</strong>
+        </p>
+        <p class="footer-ai-text">
+          Designed &amp; Developed with AI Assistance
+        </p>
+        <p class="footer-copy">
+          &copy; 2026 Altaf Alam. Suitable for College Coursework &amp; Project Evaluation. Built with Pure HTML5 &amp; CSS3.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 1: Introduction to Web Technology & Internet Fundamentals - Comprehensive notes covering Internet evolution, Client-Server architecture, HTTP/HTTPS, DNS, IP addresses, and Web Hosting.">
+  <title>Unit 1: Introduction to Web Technology &amp; Internet Fundamentals | Web Technology</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Creator Credit Bar -->
+  <aside class="creator-banner" aria-label="Project Credits">
+    <div class="creator-banner-inner">
+      <span class="badge-pill">Academic Project</span>
+      <span class="creator-name">Created by <strong>Altaf Alam</strong></span>
+      <span class="creator-sep">•</span>
+      <span class="creator-credit">Designed &amp; Developed with AI Assistance</span>
+    </div>
+  </aside>
+
+  <!-- Main Navigation Header -->
+  <header class="main-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Web Technology Home">
+        <div class="logo-badge">&lt;/&gt;</div>
+        <div class="brand-text">
+          <span>WEB TECHNOLOGY</span>
+          <span class="brand-subtitle">5-Unit Curriculum Portal</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#units" class="nav-link">All Units</a></li>
+          <li><a href="unit1.html" class="nav-link active">Unit 1</a></li>
+          <li><a href="unit2.html" class="nav-link">Unit 2</a></li>
+          <li><a href="unit3.html" class="nav-link">Unit 3</a></li>
+          <li><a href="unit4.html" class="nav-link">Unit 4</a></li>
+          <li><a href="unit5.html" class="nav-link">Unit 5</a></li>
+          <li><a href="unit2.html" class="nav-btn-highlight">Next: Unit 2 &rarr;</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Unit Hero Header -->
+    <section class="unit-hero">
+      <div class="container">
+        <div class="unit-hero-top">
+          <span class="unit-pill pill-1">Unit 01</span>
+          <span class="topic-tag">Theoretical &amp; Architectural Foundation</span>
+        </div>
+        <h1 class="unit-hero-title">Introduction to Web Technology &amp; Internet Fundamentals</h1>
+        <p class="unit-hero-intro">
+          This unit establishes the core infrastructure, networking principles, and architectural paradigms that enable worldwide computer connectivity, resource addressing, information exchange, and client-server computing.
+        </p>
+        <div class="unit-meta-row">
+          <div class="unit-meta-item"><span>📖</span> <strong>14 Major Topics</strong></div>
+          <div class="unit-meta-item"><span>⏱️</span> <strong>Estimated Study:</strong> 45 Mins</div>
+          <div class="unit-meta-item"><span>🎯</span> <strong>Key Focus:</strong> Protocols, Client-Server, DNS &amp; URL Anatomy</div>
+        </div>
+
+        <!-- Table of Contents -->
+        <nav class="toc-card" aria-label="Table of Contents">
+          <div class="toc-header">
+            <span>📑</span> Table of Contents (Direct Topic Jump)
+          </div>
+          <ul class="toc-grid">
+            <li class="toc-item"><a href="#intro"><span class="toc-num">01.</span> Introduction to Web Technology</a></li>
+            <li class="toc-item"><a href="#evolution"><span class="toc-num">02.</span> Evolution of the Internet</a></li>
+            <li class="toc-item"><a href="#internet-vs-www"><span class="toc-num">03.</span> Internet vs World Wide Web</a></li>
+            <li class="toc-item"><a href="#how-web-works"><span class="toc-num">04.</span> How the Web Works</a></li>
+            <li class="toc-item"><a href="#client-server"><span class="toc-num">05.</span> Client-Server Architecture</a></li>
+            <li class="toc-item"><a href="#browser-server"><span class="toc-num">06.</span> Web Browser and Web Server</a></li>
+            <li class="toc-item"><a href="#static-dynamic"><span class="toc-num">07.</span> Static vs Dynamic Websites</a></li>
+            <li class="toc-item"><a href="#frontend-backend"><span class="toc-num">08.</span> Frontend vs Backend Development</a></li>
+            <li class="toc-item"><a href="#http-https"><span class="toc-num">09.</span> HTTP and HTTPS Protocols</a></li>
+            <li class="toc-item"><a href="#url-structure"><span class="toc-num">10.</span> URL Structure &amp; Anatomy</a></li>
+            <li class="toc-item"><a href="#dns-domains"><span class="toc-num">11.</span> DNS and Domain Names</a></li>
+            <li class="toc-item"><a href="#ip-addresses"><span class="toc-num">12.</span> IP Addresses (IPv4 vs IPv6)</a></li>
+            <li class="toc-item"><a href="#web-hosting"><span class="toc-num">13.</span> Web Hosting Models</a></li>
+            <li class="toc-item"><a href="#web-tools"><span class="toc-num">14.</span> Modern Web Development Tools</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Content Sections -->
+    <div class="unit-content container">
+
+      <!-- Topic 1 -->
+      <section class="topic-section" id="intro">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 01</span>
+          <h2 class="topic-title">Introduction to Web Technology</h2>
+        </header>
+        <p>
+          <strong>Web Technology</strong> refers to the collection of tools, programming languages, protocols, hardware architectures, and software mechanisms used in the communication, creation, delivery, and consumption of digital content across the Internet.
+        </p>
+        <p>
+          At its core, web technology bridges the physical network of computers with human-usable interfaces. It allows information stored on server machines in remote data centers to be formatted, transmitted over optical fibers and wireless waves, and rendered into readable text, interactive buttons, images, and audio on client devices such as personal computers, smartphones, and tablets.
+        </p>
+        <div class="callout callout-key">
+          <div class="callout-icon">💡</div>
+          <div class="callout-body">
+            <h4 class="callout-title">Core Pillars of Web Technology</h4>
+            <p>The web is built on three foundational pillars: <strong>Addressing</strong> (URIs/URLs to identify resources), <strong>Transmission Protocols</strong> (HTTP/HTTPS to transfer information), and <strong>Document Formats</strong> (HTML/CSS/JS to present and execute user experiences).</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 2 -->
+      <section class="topic-section" id="evolution">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 02</span>
+          <h2 class="topic-title">Evolution of the Internet</h2>
+        </header>
+        <p>
+          The Internet did not appear overnight. It emerged through decades of military, scientific, and academic breakthroughs:
+        </p>
+        <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong>1969 &ndash; ARPANET:</strong> Funded by the United States Advanced Research Projects Agency (DARPA). The first packet-switching network interconnected four university computers (UCLA, Stanford, UC Santa Barbara, and University of Utah).</li>
+          <li><strong>1983 &ndash; Adoption of TCP/IP:</strong> The transmission control protocol and internet protocol suite became the universal standard on January 1, 1983, marking the official birth of the modern Internet.</li>
+          <li><strong>1989-1991 &ndash; Birth of the World Wide Web:</strong> British scientist <em>Sir Tim Berners-Lee</em> at CERN invented HTML, HTTP, URLs, and the first web browser/server, creating the user-friendly interface we know today.</li>
+          <li><strong>Web 1.0 (1990s &ndash; early 2000s):</strong> The "Read-Only" Web. Static HTML pages, directory portals, one-way information broadcast with minimal user interaction.</li>
+          <li><strong>Web 2.0 (mid 2000s &ndash; Present):</strong> The "Read-Write" Social Web. User-generated content, blogs, dynamic single-page applications, cloud computing, social media, and REST APIs.</li>
+          <li><strong>Web 3.0 (Emerging):</strong> The "Read-Write-Trust" Semantic Web. Incorporates decentralized protocols, artificial intelligence, edge computing, and cryptographically verified data ownership.</li>
+        </ul>
+
+        <div class="callout callout-tip">
+          <div class="callout-icon">📌</div>
+          <div class="callout-body">
+            <h4 class="callout-title">Exam Fact</h4>
+            <p>Tim Berners-Lee wrote the first web server (CERN httpd) and web browser (WorldWideWeb) on a NeXT computer at CERN in Geneva, Switzerland in late 1990.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 3 -->
+      <section class="topic-section" id="internet-vs-www">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 03</span>
+          <h2 class="topic-title">Internet vs World Wide Web</h2>
+        </header>
+        <p>
+          A common mistake among students is treating the "Internet" and the "World Wide Web" as synonyms. In reality, they exist at entirely different architectural layers of networking.
+        </p>
+
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th>Feature / Aspect</th>
+                <th>The Internet</th>
+                <th>The World Wide Web (WWW)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Definition</strong></td>
+                <td>A global physical network of interconnected computers, cables, routers, and switches.</td>
+                <td>An information-sharing software service that runs on top of the Internet infrastructure.</td>
+              </tr>
+              <tr>
+                <td><strong>Nature</strong></td>
+                <td>Physical and hardware infrastructure (Hardware + Transport).</td>
+                <td>Application software and hyperlinked multimedia content (Software + Information).</td>
+              </tr>
+              <tr>
+                <td><strong>Origin</strong></td>
+                <td>Originated in 1969 as ARPANET; formalized TCP/IP in 1983.</td>
+                <td>Invented in 1989-1991 by Tim Berners-Lee at CERN.</td>
+              </tr>
+              <tr>
+                <td><strong>Governing Protocols</strong></td>
+                <td>IP, TCP, UDP, BGP, ICMP.</td>
+                <td>HTTP, HTTPS, WebSocket, WebRTC.</td>
+              </tr>
+              <tr>
+                <td><strong>Scope of Services</strong></td>
+                <td>Hosts the WWW, Email (SMTP/IMAP), File Transfer (FTP), SSH, VoIP, DNS.</td>
+                <td>A subset of Internet services specifically for web pages, HTML documents, and web apps.</td>
+              </tr>
+              <tr>
+                <td><strong>Identifier</strong></td>
+                <td>IP Addresses (e.g., 142.250.190.46).</td>
+                <td>URLs / URIs (e.g., https://www.example.com/index.html).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Topic 4 -->
+      <section class="topic-section" id="how-web-works">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 04</span>
+          <h2 class="topic-title">How the Web Works (The Request-Response Cycle)</h2>
+        </header>
+        <p>
+          Whenever a user types an address into a browser and presses Enter, a synchronized series of networking and computing operations occurs in milliseconds:
+        </p>
+
+        <!-- CSS Diagram -->
+        <div class="diagram-box">
+          <div class="diagram-title">The Complete HTTP/HTTPS Request-Response Lifecycle</div>
+          <div class="diagram-flow">
+            <div class="diagram-node">
+              <span>👤 User</span>
+              <small>Enters URL</small>
+            </div>
+            <span class="diagram-arrow">&rarr;</span>
+            <div class="diagram-node">
+              <span>🌐 Browser</span>
+              <small>Checks Cache &amp; DNS</small>
+            </div>
+            <span class="diagram-arrow">&rarr;</span>
+            <div class="diagram-node">
+              <span>📡 DNS Resolver</span>
+              <small>Translates to IP</small>
+            </div>
+            <span class="diagram-arrow">&rarr;</span>
+            <div class="diagram-node">
+              <span>🤝 TCP + TLS</span>
+              <small>Handshake Established</small>
+            </div>
+            <span class="diagram-arrow">&rarr;</span>
+            <div class="diagram-node">
+              <span>🖥️ Web Server</span>
+              <small>Processes Request</small>
+            </div>
+            <span class="diagram-arrow">&rarr;</span>
+            <div class="diagram-node">
+              <span>📦 Response</span>
+              <small>HTML/CSS/JS Sent Back</small>
+            </div>
+          </div>
+        </div>
+
+        <ol style="margin-left: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong>Step 1: URL Parsing:</strong> The browser parses the protocol, domain name, port, and file path.</li>
+          <li><strong>Step 2: DNS Resolution:</strong> The browser checks its local cache, OS cache, and queries recursive DNS servers to locate the target machine's IP address.</li>
+          <li><strong>Step 3: TCP Connection (3-Way Handshake):</strong> The client and server establish a reliable transport connection using SYN, SYN-ACK, and ACK packets.</li>
+          <li><strong>Step 4: TLS Handshake (if HTTPS):</strong> Cryptographic keys are exchanged to negotiate encryption ciphers and verify the server's SSL certificate.</li>
+          <li><strong>Step 5: HTTP Request:</strong> The browser sends an HTTP GET request packet including headers like <code>User-Agent</code>, <code>Accept</code>, and <code>Host</code>.</li>
+          <li><strong>Step 6: Server Processing:</strong> The web server (e.g., Nginx, Apache) locates the static asset or executes backend code (PHP, Node.js, Python).</li>
+          <li><strong>Step 7: HTTP Response:</strong> The server transmits an HTTP status code (e.g., <code>200 OK</code>) along with response headers and the body payload.</li>
+          <li><strong>Step 8: Critical Rendering Path:</strong> The browser parses HTML to build the DOM, CSS to build the CSSOM, combines them into a Render Tree, calculates Layout, and Paints pixels on the screen.</li>
+        </ol>
+      </section>
+
+      <!-- Topic 5 -->
+      <section class="topic-section" id="client-server">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 05</span>
+          <h2 class="topic-title">Client-Server Architecture</h2>
+        </header>
+        <p>
+          The architecture of web technology is fundamentally built on the <strong>Client-Server model</strong>, where tasks and workloads are distributed between service requesters (clients) and service providers (servers).
+        </p>
+
+        <h3 class="subtopic-title">Architectural Tiers:</h3>
+        <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong>1-Tier Architecture:</strong> The user interface, business logic, and database all reside on the exact same local machine (e.g., an MS Access desktop application).</li>
+          <li><strong>2-Tier Architecture:</strong> The client communicates directly with a database server. Business logic typically lives in the client application (thick client) or within stored procedures.</li>
+          <li><strong>3-Tier Architecture (Standard Web Paradigm):</strong>
+            <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+              <li><strong>Presentation Tier (Client Layer):</strong> HTML, CSS, JavaScript rendered in the browser.</li>
+              <li><strong>Application Tier (Business Logic Layer):</strong> Web server and application server (Node.js, Python, Java, PHP) validating rules and operations.</li>
+              <li><strong>Data Tier (Storage Layer):</strong> Relational or NoSQL database (PostgreSQL, MySQL, MongoDB) managing persistent records.</li>
+            </ul>
+          </li>
+          <li><strong>N-Tier / Microservices Architecture:</strong> The application tier is decomposed into dozens or hundreds of independent, independently scalable microservices communicating over REST or gRPC.</li>
+        </ul>
+
+        <div class="callout callout-exam">
+          <div class="callout-icon">📝</div>
+          <div class="callout-body">
+            <h4 class="callout-title">University Exam Focus</h4>
+            <p>When asked to illustrate 3-Tier Architecture, always sketch three distinct blocks: <em>Client Tier (Browser)</em> &harr; <em>Logic Tier (Web/App Server)</em> &harr; <em>Data Tier (Database Server)</em>. Highlight that separation of concerns improves security and modular maintenance.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 6 -->
+      <section class="topic-section" id="browser-server">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 06</span>
+          <h2 class="topic-title">Web Browser and Web Server</h2>
+        </header>
+        <p>
+          Web communication is an ongoing conversation between two distinct software entities:
+        </p>
+
+        <h3 class="subtopic-title">What is a Web Browser?</h3>
+        <p>
+          A web browser (client-side application) is a software program designed to retrieve, interpret, and display documents from the web. Major modern browsers include Google Chrome, Mozilla Firefox, Apple Safari, and Microsoft Edge.
+        </p>
+        <p>
+          Key components of a browser include:
+        </p>
+        <ul style="margin-left: 1.5rem; margin-bottom: 1.25rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong>Rendering Engine:</strong> Translates HTML and CSS into visual pixels (e.g., Blink in Chrome/Edge, Gecko in Firefox, WebKit in Safari).</li>
+          <li><strong>JavaScript Engine:</strong> Compiles and executes client script (e.g., V8 in Chrome, SpiderMonkey in Firefox, JavaScriptCore in Safari).</li>
+          <li><strong>Networking Layer:</strong> Handles HTTP, TCP, SSL/TLS connections and caching.</li>
+        </ul>
+
+        <h3 class="subtopic-title">What is a Web Server?</h3>
+        <p>
+          A web server has two definitions: <strong>Hardware:</strong> A physical computer connected to the internet that stores web assets; and <strong>Software:</strong> A server daemon listening continuously on standard ports (Port 80 for HTTP, Port 443 for HTTPS) that accepts client requests, checks access permissions, and returns responses. Common examples are <em>Nginx</em>, <em>Apache HTTP Server</em>, and <em>Caddy</em>.
+        </p>
+      </section>
+
+      <!-- Topic 7 -->
+      <section class="topic-section" id="static-dynamic">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 07</span>
+          <h2 class="topic-title">Static vs Dynamic Websites</h2>
+        </header>
+        <p>
+          Websites are categorized based on how their content is generated and delivered:
+        </p>
+
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th>Factor</th>
+                <th>Static Website</th>
+                <th>Dynamic Website</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Content Generation</strong></td>
+                <td>Pre-written files (HTML, CSS, JS, images) stored on the server disk. Returned as-is.</td>
+                <td>Generated on-the-fly by server scripts querying databases at the moment of request.</td>
+              </tr>
+              <tr>
+                <td><strong>Personalization</strong></td>
+                <td>Identical content for every visitor.</td>
+                <td>Personalized per user (e.g., dashboards, recommendations, logged-in profiles).</td>
+              </tr>
+              <tr>
+                <td><strong>Database Requirement</strong></td>
+                <td>No backend database is required.</td>
+                <td>Usually requires a database (SQL/NoSQL) to fetch user records and products.</td>
+              </tr>
+              <tr>
+                <td><strong>Speed &amp; Caching</strong></td>
+                <td>Extremely fast; easily distributed across global Content Delivery Networks (CDNs).</td>
+                <td>Requires server processing time and database query latency before responding.</td>
+              </tr>
+              <tr>
+                <td><strong>Maintenance</strong></td>
+                <td>Requires manual edits to individual HTML files for content updates.</td>
+                <td>Content managed easily via administrative dashboards and CMS interfaces.</td>
+              </tr>
+              <tr>
+                <td><strong>Examples</strong></td>
+                <td>Portfolios, documentation pages, academic course notes, landing pages.</td>
+                <td>E-commerce stores (Amazon), social networks (Instagram), banking portals.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Topic 8 -->
+      <section class="topic-section" id="frontend-backend">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 08</span>
+          <h2 class="topic-title">Frontend vs Backend Development</h2>
+        </header>
+        <p>
+          Modern web engineering is divided into two primary disciplines:
+        </p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 1.5rem 0;">
+          <div style="background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); padding: 1.5rem; border-radius: 12px;">
+            <h4 style="color: var(--cyan-light); margin-bottom: 0.75rem; font-size: 1.2rem;">🖥️ Frontend (Client-Side)</h4>
+            <p style="font-size: 0.92rem;">Everything the end-user sees, clicks, touches, and navigates inside the browser viewport.</p>
+            <ul style="font-size: 0.88rem; color: #cbd5e1; margin-left: 1.2rem; line-height: 1.8;">
+              <li><strong>HTML5:</strong> Content structure and semantics.</li>
+              <li><strong>CSS3:</strong> Styling, typography, responsive grid layouts.</li>
+              <li><strong>JavaScript:</strong> Interactivity, DOM manipulation, animations.</li>
+              <li><strong>Key Concerns:</strong> User experience (UX), accessibility (a11y), responsive breakpoints, and client performance.</li>
+            </ul>
+          </div>
+          <div style="background: rgba(168, 85, 247, 0.08); border: 1px solid rgba(168, 85, 247, 0.25); padding: 1.5rem; border-radius: 12px;">
+            <h4 style="color: #c084fc; margin-bottom: 0.75rem; font-size: 1.2rem;">⚙️ Backend (Server-Side)</h4>
+            <p style="font-size: 0.92rem;">The unseen computational engine handling business rules, data persistence, and security authentication.</p>
+            <ul style="font-size: 0.88rem; color: #cbd5e1; margin-left: 1.2rem; line-height: 1.8;">
+              <li><strong>Languages:</strong> Node.js, Python, Java, PHP, Go, C#.</li>
+              <li><strong>Databases:</strong> PostgreSQL, MySQL, Redis, MongoDB.</li>
+              <li><strong>APIs:</strong> RESTful endpoints, GraphQL, WebSockets.</li>
+              <li><strong>Key Concerns:</strong> Security, database integrity, rate limiting, encryption, and horizontal scalability.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 9 -->
+      <section class="topic-section" id="http-https">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 09</span>
+          <h2 class="topic-title">HTTP and HTTPS Protocols</h2>
+        </header>
+        <p>
+          <strong>HTTP (HyperText Transfer Protocol)</strong> is an application-layer, stateless, request-response communication protocol operating over TCP port 80. Because HTTP transmits all headers and data as plain text, it is vulnerable to eavesdropping and Man-in-the-Middle (MitM) attacks.
+        </p>
+        <p>
+          <strong>HTTPS (HTTP Secure)</strong> encrypts the HTTP communication channel using <strong>SSL/TLS (Secure Sockets Layer / Transport Layer Security)</strong> over port 443. All transmitted URLs, query strings, headers, passwords, and cookie values are strongly encrypted.
+        </p>
+
+        <h3 class="subtopic-title">Essential HTTP Methods:</h3>
+        <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><code>GET</code>: Requests data from a specified resource (should be idempotent and safe; no side effects).</li>
+          <li><code>POST</code>: Submits data to be processed to a specified resource (e.g., submitting a registration form).</li>
+          <li><code>PUT</code>: Replaces the current representation of the target resource with the uploaded payload.</li>
+          <li><code>PATCH</code>: Applies partial modifications to a resource.</li>
+          <li><code>DELETE</code>: Removes the specified resource from the server.</li>
+        </ul>
+
+        <h3 class="subtopic-title">HTTP Response Status Code Categories:</h3>
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th>Code Range</th>
+                <th>Classification</th>
+                <th>Common Examples</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>1xx</code></td>
+                <td>Informational</td>
+                <td><code>101 Switching Protocols</code></td>
+              </tr>
+              <tr>
+                <td><code>2xx</code></td>
+                <td>Success</td>
+                <td><code>200 OK</code>, <code>201 Created</code>, <code>204 No Content</code></td>
+              </tr>
+              <tr>
+                <td><code>3xx</code></td>
+                <td>Redirection</td>
+                <td><code>301 Moved Permanently</code>, <code>304 Not Modified</code> (Cache hit)</td>
+              </tr>
+              <tr>
+                <td><code>4xx</code></td>
+                <td>Client Error</td>
+                <td><code>400 Bad Request</code>, <code>401 Unauthorized</code>, <code>403 Forbidden</code>, <code>404 Not Found</code></td>
+              </tr>
+              <tr>
+                <td><code>5xx</code></td>
+                <td>Server Error</td>
+                <td><code>500 Internal Server Error</code>, <code>502 Bad Gateway</code>, <code>503 Service Unavailable</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Topic 10 -->
+      <section class="topic-section" id="url-structure">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 10</span>
+          <h2 class="topic-title">URL Structure &amp; Anatomy</h2>
+        </header>
+        <p>
+          A <strong>Uniform Resource Locator (URL)</strong> is a standardized string format used to specify where a resource is available on the Internet and the mechanism for retrieving it.
+        </p>
+
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">URL Anatomy Breakdown</span>
+            <span class="code-lang-badge">Syntax</span>
+          </div>
+          <div class="code-block">https://www.example.com:443/courses/web-tech/unit1.html?semester=3&amp;lang=en#intro
+|---|   |---| |---------| |-| |-------------------------| |-------------------| |---|
+Scheme  Sub-  Domain name Port         Path                  Query Parameters   Anchor/
+        domain                                                                  Fragment</div>
+        </div>
+
+        <ul style="margin-left: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong>Scheme / Protocol:</strong> Defines the communication protocol (<code>https://</code>, <code>http://</code>, <code>ftp://</code>).</li>
+          <li><strong>Subdomain:</strong> Specific subdivision of a domain (e.g., <code>www</code>, <code>portal</code>, <code>blog</code>).</li>
+          <li><strong>Domain Name:</strong> Human-readable server identifier (e.g., <code>example.com</code>).</li>
+          <li><strong>Port Number:</strong> Network socket port (default <code>80</code> for HTTP, <code>443</code> for HTTPS; usually omitted).</li>
+          <li><strong>Path:</strong> File directory hierarchy on the server locating the resource (<code>/courses/web-tech/unit1.html</code>).</li>
+          <li><strong>Query String:</strong> Key-value pairs prefixed by <code>?</code> and separated by <code>&amp;</code> used to pass parameters to scripts.</li>
+          <li><strong>Fragment / Anchor:</strong> Prefixed by <code>#</code>; scrolls the browser directly to an element with that ID without a page reload.</li>
+        </ul>
+      </section>
+
+      <!-- Topic 11 -->
+      <section class="topic-section" id="dns-domains">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 11</span>
+          <h2 class="topic-title">DNS and Domain Names</h2>
+        </header>
+        <p>
+          The <strong>Domain Name System (DNS)</strong> is often called the "phonebook of the Internet." Humans recall alphabetical names (e.g., <code>google.com</code>), while computer routers communicate using numerical IP addresses (e.g., <code>142.250.190.46</code>). DNS resolves names to numbers.
+        </p>
+
+        <h3 class="subtopic-title">Hierarchical DNS Resolution Steps:</h3>
+        <ol style="margin-left: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong>1. Recursive DNS Resolver:</strong> Provided by your Internet Service Provider (ISP) or third-party (e.g., Cloudflare <code>1.1.1.1</code>, Google <code>8.8.8.8</code>). It acts as the detective hunting for the IP.</li>
+          <li><strong>2. Root Nameservers:</strong> 13 logical root server authorities worldwide that direct the query to the correct Top-Level Domain (TLD) server.</li>
+          <li><strong>3. TLD Nameservers:</strong> Directs requests based on the domain suffix: <code>.com</code>, <code>.edu</code>, <code>.org</code>, or country code TLDs like <code>.in</code>, <code>.uk</code>.</li>
+          <li><strong>4. Authoritative Nameserver:</strong> The final DNS authority that holds the actual <strong>A Record</strong> (IPv4) or <strong>AAAA Record</strong> (IPv6) and returns the definitive IP address.</li>
+        </ol>
+
+        <div class="callout callout-important">
+          <div class="callout-icon">⚡</div>
+          <div class="callout-body">
+            <h4 class="callout-title">DNS Caching</h4>
+            <p>To prevent massive network overhead, DNS records specify a <strong>TTL (Time to Live)</strong> value in seconds. Once resolved, operating systems and browsers cache the result locally.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 12 -->
+      <section class="topic-section" id="ip-addresses">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 12</span>
+          <h2 class="topic-title">IP Addresses (IPv4 vs IPv6)</h2>
+        </header>
+        <p>
+          An <strong>Internet Protocol (IP) address</strong> is a unique numerical identifier assigned to every device connected to a computer network that uses the Internet Protocol for communication.
+        </p>
+
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th>Property</th>
+                <th>IPv4 (Internet Protocol Version 4)</th>
+                <th>IPv6 (Internet Protocol Version 6)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Address Length</strong></td>
+                <td>32 bits (4 bytes)</td>
+                <td>128 bits (16 bytes)</td>
+              </tr>
+              <tr>
+                <td><strong>Address Format</strong></td>
+                <td>Dotted-decimal notation (e.g., <code>192.168.1.1</code>)</td>
+                <td>Hexadecimal notation with colons (e.g., <code>2001:0db8:85a3::8a2e:0370:7334</code>)</td>
+              </tr>
+              <tr>
+                <td><strong>Total Address Space</strong></td>
+                <td>\(2^{32} \approx 4.29 \text{ billion}\) addresses (now exhausted)</td>
+                <td>\(2^{128} \approx 3.4 \times 10^{38}\) addresses (virtually inexhaustible)</td>
+              </tr>
+              <tr>
+                <td><strong>Configuration</strong></td>
+                <td>Manual or DHCP</td>
+                <td>Auto-configuration (SLAAC) or DHCPv6</td>
+              </tr>
+              <tr>
+                <td><strong>Built-in Security</strong></td>
+                <td>IPsec is optional and add-on</td>
+                <td>IPsec was engineered as an integral part of the design</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Topic 13 -->
+      <section class="topic-section" id="web-hosting">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 13</span>
+          <h2 class="topic-title">Web Hosting Models</h2>
+        </header>
+        <p>
+          Web hosting is a service that provisions server storage space, CPU power, and network bandwidth so that websites are continuously accessible to users worldwide.
+        </p>
+        <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong>Shared Hosting:</strong> Hundreds of websites reside on a single physical server, sharing CPU, RAM, and disk space. Low cost, but performance drops if a neighboring site receives heavy traffic.</li>
+          <li><strong>VPS (Virtual Private Server) Hosting:</strong> A physical server is partitioned into isolated virtual machines via a hypervisor. Each VPS has dedicated RAM and CPU slices.</li>
+          <li><strong>Dedicated Hosting:</strong> The entire physical server hardware is leased exclusively to one organization. Maximum control, security, and computing power, but highest cost.</li>
+          <li><strong>Cloud Hosting:</strong> Websites operate across an elastic cluster of virtualized cloud instances (e.g., AWS, Google Cloud, Microsoft Azure) that auto-scale dynamically with traffic spikes.</li>
+        </ul>
+      </section>
+
+      <!-- Topic 14 -->
+      <section class="topic-section" id="web-tools">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 14</span>
+          <h2 class="topic-title">Introduction to Web Development Tools</h2>
+        </header>
+        <p>
+          Professional web developers rely on a standardized ecosystem of developer utilities:
+        </p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; margin-top: 1rem;">
+          <div class="feature-box">
+            <h4 class="feature-title">📝 Code Editors &amp; IDEs</h4>
+            <p class="feature-desc">Visual Studio Code, Sublime Text, WebStorm with syntax highlighting, auto-complete (IntelliSense), and linting.</p>
+          </div>
+          <div class="feature-box">
+            <h4 class="feature-title">🔍 Browser DevTools</h4>
+            <p class="feature-desc">Built-in browser inspectors (F12) to audit the DOM tree, live CSS rules, Network request timelines, and JavaScript consoles.</p>
+          </div>
+          <div class="feature-box">
+            <h4 class="feature-title">🌿 Version Control (Git)</h4>
+            <p class="feature-desc">Distributed version control to track file changes, manage branches, and collaborate via GitHub/GitLab repositories.</p>
+          </div>
+          <div class="feature-box">
+            <h4 class="feature-title">📦 Package Managers</h4>
+            <p class="feature-desc">NPM, PNPM, Yarn to install open-source libraries, build tools, compilers, and development servers.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Unit Summary -->
+      <div class="summary-card">
+        <h3 class="summary-title"><span>📌</span> Unit 1: Quick Revision &amp; Exam Checklist</h3>
+        <ul class="summary-list">
+          <li class="summary-item"><span class="summary-check">&check;</span> Understand the difference between the Internet (hardware network) and WWW (software information system).</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Master the 8-step request-response lifecycle from URL input to browser render.</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Sketch and explain 3-Tier Client-Server Architecture (Presentation, Business Logic, Data).</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Memorize the 5 HTTP status code families (1xx, 2xx, 3xx, 4xx, 5xx).</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Distinguish IPv4 (32-bit dotted-decimal) vs IPv6 (128-bit hexadecimal).</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Explain the hierarchical DNS lookup process through Root, TLD, and Authoritative servers.</li>
+        </ul>
+      </div>
+
+      <!-- Unit Pagination Navigation -->
+      <nav class="unit-pagination" aria-label="Unit Navigation">
+        <a href="index.html" class="pag-card pag-home">
+          <span class="pag-label">Course Hub</span>
+          <span class="pag-title">&larr; Back to Homepage</span>
+        </a>
+        <a href="unit2.html" class="pag-card" style="text-align: right;">
+          <span class="pag-label">Next Module</span>
+          <span class="pag-title">Unit 2: HTML5 &amp; Structure &rarr;</span>
+        </a>
+      </nav>
+
+    </div>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>WEB TECHNOLOGY</h3>
+          <p class="footer-desc">
+            An exhaustive 5-unit educational resource engineered for academic excellence, technical mastery, and semester examination readiness.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Course Units</h4>
+          <ul class="footer-links">
+            <li><a href="unit1.html">Unit 1: Internet Fundamentals</a></li>
+            <li><a href="unit2.html">Unit 2: HTML5 Structure</a></li>
+            <li><a href="unit3.html">Unit 3: CSS3 Styling</a></li>
+            <li><a href="unit4.html">Unit 4: JavaScript &amp; DOM</a></li>
+            <li><a href="unit5.html">Unit 5: Backend &amp; Security</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Unit 1 Topics</h4>
+          <ul class="footer-links">
+            <li><a href="#how-web-works">Request-Response Flow</a></li>
+            <li><a href="#client-server">Client-Server Model</a></li>
+            <li><a href="#http-https">HTTP &amp; HTTPS</a></li>
+            <li><a href="#dns-domains">DNS Resolution</a></li>
+            <li><a href="#ip-addresses">IPv4 vs IPv6</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Credits</h4>
+          <p style="font-size: 0.85rem; color: #94a3b8; line-height: 1.6;">
+            Created by <strong style="color: var(--cyan-light);">Altaf Alam</strong><br>
+            Designed &amp; Developed with AI Assistance
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-credit-text">
+          Web Technology – Academic Project | Created by <strong>Altaf Alam</strong>
+        </p>
+        <p class="footer-ai-text">
+          Designed &amp; Developed with AI Assistance
+        </p>
+        <p class="footer-copy">
+          &copy; 2026 Altaf Alam. Suitable for College Coursework &amp; Project Evaluation. Built with Pure HTML5 &amp; CSS3.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

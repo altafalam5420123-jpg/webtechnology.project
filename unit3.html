@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 3: CSS3 & Web Page Styling - Detailed educational reference covering CSS Box Model, Flexbox, Grid, Selectors, Transforms, Animations, and Responsive Media Queries.">
+  <title>Unit 3: CSS3 &amp; Web Page Styling | Web Technology</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Creator Bar -->
+  <aside class="creator-banner" aria-label="Project Credits">
+    <div class="creator-banner-inner">
+      <span class="badge-pill">Academic Project</span>
+      <span class="creator-name">Created by <strong>Altaf Alam</strong></span>
+      <span class="creator-sep">•</span>
+      <span class="creator-credit">Designed &amp; Developed with AI Assistance</span>
+    </div>
+  </aside>
+
+  <!-- Main Navigation Header -->
+  <header class="main-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Web Technology Home">
+        <div class="logo-badge">&lt;/&gt;</div>
+        <div class="brand-text">
+          <span>WEB TECHNOLOGY</span>
+          <span class="brand-subtitle">5-Unit Curriculum Portal</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#units" class="nav-link">All Units</a></li>
+          <li><a href="unit1.html" class="nav-link">Unit 1</a></li>
+          <li><a href="unit2.html" class="nav-link">Unit 2</a></li>
+          <li><a href="unit3.html" class="nav-link active">Unit 3</a></li>
+          <li><a href="unit4.html" class="nav-link">Unit 4</a></li>
+          <li><a href="unit5.html" class="nav-link">Unit 5</a></li>
+          <li><a href="unit4.html" class="nav-btn-highlight">Next: Unit 4 &rarr;</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Unit Hero Header -->
+    <section class="unit-hero">
+      <div class="container">
+        <div class="unit-hero-top">
+          <span class="unit-pill pill-3">Unit 03</span>
+          <span class="topic-tag">Styling, Layout Engines &amp; Responsive UI</span>
+        </div>
+        <h1 class="unit-hero-title">CSS3 &amp; Web Page Styling</h1>
+        <p class="unit-hero-intro">
+          Cascading Style Sheets (CSS3) empower developers to transform raw markup into aesthetically stunning, responsive, and animated user interfaces. This unit covers styling mechanics, modern layout engines (Flexbox &amp; Grid), the Box Model, transitions, and media queries.
+        </p>
+        <div class="unit-meta-row">
+          <div class="unit-meta-item"><span>📖</span> <strong>20 Major Topics</strong></div>
+          <div class="unit-meta-item"><span>⏱️</span> <strong>Estimated Study:</strong> 60 Mins</div>
+          <div class="unit-meta-item"><span>🎯</span> <strong>Key Focus:</strong> Box Model, Flexbox, Grid, Animations &amp; Media Queries</div>
+        </div>
+
+        <!-- Table of Contents -->
+        <nav class="toc-card" aria-label="Table of Contents">
+          <div class="toc-header">
+            <span>📑</span> Table of Contents (Direct Topic Jump)
+          </div>
+          <ul class="toc-grid">
+            <li class="toc-item"><a href="#intro-css"><span class="toc-num">01.</span> Introduction to CSS</a></li>
+            <li class="toc-item"><a href="#importance-css"><span class="toc-num">02.</span> Importance &amp; Benefits of CSS</a></li>
+            <li class="toc-item"><a href="#css-methods"><span class="toc-num">03.</span> Inline, Internal &amp; External CSS</a></li>
+            <li class="toc-item"><a href="#css-syntax"><span class="toc-num">04.</span> CSS Syntax &amp; Rule Sets</a></li>
+            <li class="toc-item"><a href="#selectors"><span class="toc-num">05.</span> Comprehensive Selectors</a></li>
+            <li class="toc-item"><a href="#colors"><span class="toc-num">06.</span> Colors &amp; CSS Variables</a></li>
+            <li class="toc-item"><a href="#backgrounds"><span class="toc-num">07.</span> Backgrounds &amp; Gradients</a></li>
+            <li class="toc-item"><a href="#text-styling"><span class="toc-num">08.</span> Text Styling &amp; Typography</a></li>
+            <li class="toc-item"><a href="#fonts"><span class="toc-num">09.</span> Web Fonts &amp; @font-face</a></li>
+            <li class="toc-item"><a href="#box-model"><span class="toc-num">10.</span> The CSS Box Model</a></li>
+            <li class="toc-item"><a href="#box-sizing"><span class="toc-num">11.</span> Margin, Padding &amp; Box-Sizing</a></li>
+            <li class="toc-item"><a href="#width-height"><span class="toc-num">12.</span> Width, Height &amp; Units</a></li>
+            <li class="toc-item"><a href="#display"><span class="toc-num">13.</span> Display Properties</a></li>
+            <li class="toc-item"><a href="#positioning"><span class="toc-num">14.</span> CSS Positioning Mechanics</a></li>
+            <li class="toc-item"><a href="#flexbox"><span class="toc-num">15.</span> Modern Flexbox Layout</a></li>
+            <li class="toc-item"><a href="#grid"><span class="toc-num">16.</span> CSS Grid Layout Engine</a></li>
+            <li class="toc-item"><a href="#pseudo"><span class="toc-num">17.</span> Pseudo-Classes &amp; Pseudo-Elements</a></li>
+            <li class="toc-item"><a href="#transitions-transforms"><span class="toc-num">18.</span> Transitions &amp; 2D/3D Transforms</a></li>
+            <li class="toc-item"><a href="#animations"><span class="toc-num">19.</span> Keyframe Animations (@keyframes)</a></li>
+            <li class="toc-item"><a href="#responsive-media"><span class="toc-num">20.</span> Responsive Design &amp; Media Queries</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Content Sections -->
+    <div class="unit-content container">
+
+      <!-- Topic 1 -->
+      <section class="topic-section" id="intro-css">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 01</span>
+          <h2 class="topic-title">Introduction to CSS</h2>
+        </header>
+        <p>
+          <strong>CSS (Cascading Style Sheets)</strong> is a style sheet language used to describe the presentation, formatting, visual design, and responsive layout of a document written in HTML or XML.
+        </p>
+        <p>
+          While HTML constructs the semantic skeleton (nouns and verbs of the document), CSS defines the aesthetic skin: colors, typography, spacing, multi-column grids, and motion.
+        </p>
+      </section>
+
+      <!-- Topic 2 -->
+      <section class="topic-section" id="importance-css">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 02</span>
+          <h2 class="topic-title">Importance &amp; Benefits of CSS</h2>
+        </header>
+        <ul style="margin-left: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong>Separation of Concerns:</strong> Disentangles pure structural markup from visual presentation, making codebases easier to maintain and refactor.</li>
+          <li><strong>Global Site-Wide Consistency:</strong> Changing a single line in an external stylesheet can instantly update colors and fonts across thousands of pages.</li>
+          <li><strong>Bandwidth Reduction:</strong> External stylesheets are cached by browsers upon first load, accelerating subsequent page views.</li>
+          <li><strong>Multi-Device Responsiveness:</strong> Adapts layouts seamlessly across smartphones, tablets, laptops, and 4K displays through media queries.</li>
+        </ul>
+      </section>
+
+      <!-- Topic 3 -->
+      <section class="topic-section" id="css-methods">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 03</span>
+          <h2 class="topic-title">Inline, Internal, and External CSS</h2>
+        </header>
+        <p>
+          CSS rules can be incorporated into an HTML project using three distinct methods:
+        </p>
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th>Method</th>
+                <th>Syntax / Location</th>
+                <th>Pros</th>
+                <th>Cons &amp; Best Practice</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Inline CSS</strong></td>
+                <td>Inside element attribute:<br><code>&lt;p style="color:red;"&gt;</code></td>
+                <td>Highest specificity; quick for testing single tags.</td>
+                <td>Violates separation of concerns; clutters HTML; unmaintainable. Avoid in production.</td>
+              </tr>
+              <tr>
+                <td><strong>Internal CSS</strong></td>
+                <td>Inside <code>&lt;head&gt;</code> within:<br><code>&lt;style&gt; ... &lt;/style&gt;</code></td>
+                <td>Styles single-page documents without external HTTP requests.</td>
+                <td>Cannot be reused across other HTML files; increases document size.</td>
+              </tr>
+              <tr>
+                <td><strong>External CSS</strong></td>
+                <td>Separate <code>.css</code> file linked via:<br><code>&lt;link rel="stylesheet" href="style.css"&gt;</code></td>
+                <td>Cached by browser; shared across entire multi-page site; clean markup.</td>
+                <td><strong>Industry Gold Standard.</strong> Recommended for all professional web projects.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Topic 4 -->
+      <section class="topic-section" id="css-syntax">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 04</span>
+          <h2 class="topic-title">CSS Syntax &amp; Rule Sets</h2>
+        </header>
+        <p>
+          A CSS rule consists of a <strong>Selector</strong> and a <strong>Declaration Block</strong>:
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">CSS Rule Anatomy</span>
+            <span class="code-lang-badge">CSS</span>
+          </div>
+          <div class="code-block"><span class="syn-sel">h1</span> {
+  <span class="syn-prop">color</span>: <span class="syn-val">#00f2fe</span>;          <span class="syn-comm">/* Property: Value; (Declaration 1) */</span>
+  <span class="syn-prop">font-size</span>: <span class="syn-val">2.5rem</span>;       <span class="syn-comm">/* Property: Value; (Declaration 2) */</span>
+  <span class="syn-prop">text-align</span>: <span class="syn-val">center</span>;      <span class="syn-comm">/* Property: Value; (Declaration 3) */</span>
+}</div>
+        </div>
+        <p>
+          The <em>Cascade</em> resolves styling conflicts based on three principles: <strong>Importance</strong> (e.g. <code>!important</code>), <strong>Specificity</strong> (Inline &gt; ID &gt; Class/Attribute &gt; Element), and <strong>Source Order</strong> (later rules override earlier rules).
+        </p>
+      </section>
+
+      <!-- Topic 5 -->
+      <section class="topic-section" id="selectors">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 05</span>
+          <h2 class="topic-title">Comprehensive Selectors</h2>
+        </header>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">CSS Selectors Overview</span>
+            <span class="code-lang-badge">CSS</span>
+          </div>
+          <div class="code-block"><span class="syn-comm">/* 1. Universal Selector */</span>
+<span class="syn-sel">*</span> { <span class="syn-prop">margin</span>: <span class="syn-val">0</span>; <span class="syn-prop">box-sizing</span>: <span class="syn-val">border-box</span>; }
+
+<span class="syn-comm">/* 2. Type / Element Selector */</span>
+<span class="syn-sel">p</span> { <span class="syn-prop">line-height</span>: <span class="syn-val">1.6</span>; }
+
+<span class="syn-comm">/* 3. Class Selector (prefixed with dot) */</span>
+<span class="syn-sel">.card</span> { <span class="syn-prop">border-radius</span>: <span class="syn-val">12px</span>; }
+
+<span class="syn-comm">/* 4. ID Selector (prefixed with hash) */</span>
+<span class="syn-sel">#main-nav</span> { <span class="syn-prop">position</span>: <span class="syn-val">sticky</span>; }
+
+<span class="syn-comm">/* 5. Descendant Combinator (space) */</span>
+<span class="syn-sel">article p</span> { <span class="syn-prop">color</span>: <span class="syn-val">#cbd5e1</span>; }
+
+<span class="syn-comm">/* 6. Child Combinator (&gt;) */</span>
+<span class="syn-sel">ul &gt; li</span> { <span class="syn-prop">list-style</span>: <span class="syn-val">square</span>; }
+
+<span class="syn-comm">/* 7. Attribute Selector */</span>
+<span class="syn-sel">input[type="email"]</span> { <span class="syn-prop">border-color</span>: <span class="syn-val">#38bdf8</span>; }</div>
+        </div>
+      </section>
+
+      <!-- Topic 6 -->
+      <section class="topic-section" id="colors">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 06</span>
+          <h2 class="topic-title">Colors &amp; CSS Custom Properties (Variables)</h2>
+        </header>
+        <p>
+          Colors can be defined via <strong>Hexadecimal</strong> (<code>#00f2fe</code>), <strong>RGB / RGBA</strong> (<code>rgba(0, 242, 254, 0.8)</code>), or <strong>HSL / HSLA</strong>.
+        </p>
+        <p>
+          <strong>CSS Variables</strong> provide reusable values across entire stylesheets:
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">CSS Variables Implementation</span>
+            <span class="code-lang-badge">CSS</span>
+          </div>
+          <div class="code-block"><span class="syn-sel">:root</span> {
+  <span class="syn-prop">--primary-cyan</span>: <span class="syn-val">#00f2fe</span>;
+  <span class="syn-prop">--card-bg</span>: <span class="syn-val">rgba(15, 23, 42, 0.85)</span>;
+}
+
+<span class="syn-sel">.hero-btn</span> {
+  <span class="syn-prop">background</span>: <span class="syn-func">var</span>(--primary-cyan);
+  <span class="syn-prop">color</span>: <span class="syn-val">#070b14</span>;
+}</div>
+        </div>
+      </section>
+
+      <!-- Topic 7 -->
+      <section class="topic-section" id="backgrounds">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 07</span>
+          <h2 class="topic-title">Backgrounds &amp; Gradients</h2>
+        </header>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Background and Gradient Properties</span>
+            <span class="code-lang-badge">CSS</span>
+          </div>
+          <div class="code-block"><span class="syn-sel">.banner</span> {
+  <span class="syn-comm">/* Linear Gradient */</span>
+  <span class="syn-prop">background</span>: <span class="syn-func">linear-gradient</span>(<span class="syn-val">135deg</span>, <span class="syn-val">#00f2fe</span> <span class="syn-val">0%</span>, <span class="syn-val">#6366f1</span> <span class="syn-val">100%</span>);
+  
+  <span class="syn-comm">/* Background Image with cover scaling */</span>
+  <span class="syn-prop">background-image</span>: <span class="syn-func">url</span>(<span class="syn-str">'hero-bg.jpg'</span>);
+  <span class="syn-prop">background-size</span>: <span class="syn-val">cover</span>;
+  <span class="syn-prop">background-position</span>: <span class="syn-val">center center</span>;
+  <span class="syn-prop">background-repeat</span>: <span class="syn-val">no-repeat</span>;
+}</div>
+        </div>
+      </section>
+
+      <!-- Topic 8 & 9 -->
+      <section class="topic-section" id="text-styling">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 08 &amp; 09</span>
+          <h2 class="topic-title">Text Styling, Typography &amp; Web Fonts</h2>
+        </header>
+        <p>
+          Typography controls the legibility and character of content:
+        </p>
+        <ul style="margin-left: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><code>font-family</code>: Defines fallback font stacks (e.g., <code>'Inter', -apple-system, sans-serif</code>).</li>
+          <li><code>font-size</code>: Sized using relative units like <code>rem</code> (relative to root html font size) or <code>em</code>.</li>
+          <li><code>line-height</code>: Recommended <code>1.5</code> to <code>1.7</code> for readable paragraph copy.</li>
+          <li><code>letter-spacing</code>: Adjusts tracking between individual characters.</li>
+          <li><code>@font-face</code>: Enables custom web fonts downloaded from servers or Google Fonts.</li>
+        </ul>
+      </section>
+
+      <!-- Topic 10 & 11 -->
+      <section class="topic-section" id="box-model">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 10 &amp; 11</span>
+          <h2 class="topic-title">The CSS Box Model &amp; Box-Sizing</h2>
+        </header>
+        <p>
+          Every element rendered in HTML is treated by the browser engine as a rectangular box. The Box Model comprises four concentric layers:
+        </p>
+
+        <!-- CSS Box Model Visual Diagram -->
+        <div class="box-model-demo">
+          <div class="box-label box-margin-label">MARGIN (Clears surrounding area outside border)</div>
+          <div class="box-border-area">
+            <div class="box-label box-border-label">BORDER (Wraps padding and content)</div>
+            <div class="box-padding-area">
+              <div class="box-label box-padding-label">PADDING (Clears space around content inside border)</div>
+              <div class="box-content-area">
+                CONTENT (Text, Images &amp; Media)
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout callout-exam">
+          <div class="callout-icon">📝</div>
+          <div class="callout-body">
+            <h4 class="callout-title">Universal Box-Sizing Reset</h4>
+            <p>By default, <code>box-sizing: content-box</code> adds padding and border on top of declared width, causing overflow bugs. The industry standard reset ensures width includes padding and borders:</p>
+            <div class="code-block" style="padding: 0.5rem; margin-top: 0.5rem; background: rgba(0,0,0,0.4);"><span class="syn-sel">*, *::before, *::after</span> { <span class="syn-prop">box-sizing</span>: <span class="syn-val">border-box</span>; }</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic 12 & 13 -->
+      <section class="topic-section" id="display">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 12 &amp; 13</span>
+          <h2 class="topic-title">Display Properties &amp; Dimension Sizing</h2>
+        </header>
+        <p>
+          The <code>display</code> property determines how an element behaves in the document flow:
+        </p>
+        <ul style="margin-left: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong><code>block</code>:</strong> Starts on a new line and stretches to take up 100% of available width (e.g., <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code>). Respects width, height, margins, and padding.</li>
+          <li><strong><code>inline</code>:</strong> Flows within text without breaking onto a new line (e.g., <code>&lt;span&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;strong&gt;</code>). Ignores width, height, and vertical margins.</li>
+          <li><strong><code>inline-block</code>:</strong> Flows inline with text, but respects explicit width, height, and vertical spacing.</li>
+          <li><strong><code>none</code>:</strong> Completely removes the element from the document layout (unlike <code>visibility: hidden</code>, which leaves an empty space).</li>
+          <li><strong><code>flex</code> &amp; <code>grid</code>:</strong> Activates 1D Flexbox or 2D Grid formatting contexts.</li>
+        </ul>
+      </section>
+
+      <!-- Topic 14 -->
+      <section class="topic-section" id="positioning">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 14</span>
+          <h2 class="topic-title">CSS Positioning Mechanics</h2>
+        </header>
+        <div class="table-responsive">
+          <table class="academic-table">
+            <thead>
+              <tr>
+                <th>Position Value</th>
+                <th>Offset Context &amp; Behavior</th>
+                <th>In Normal Flow?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>static</code></td>
+                <td>Default flow. Offsets (top, left) have no effect.</td>
+                <td>Yes</td>
+              </tr>
+              <tr>
+                <td><code>relative</code></td>
+                <td>Offset relative to its own natural position without affecting surrounding siblings.</td>
+                <td>Yes (preserves original space)</td>
+              </tr>
+              <tr>
+                <td><code>absolute</code></td>
+                <td>Positioned relative to its nearest <em>positioned ancestor</em> (ancestor with non-static position).</td>
+                <td>No (pulled out of flow)</td>
+              </tr>
+              <tr>
+                <td><code>fixed</code></td>
+                <td>Positioned relative to the browser viewport window; stays pinned during scrolling.</td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td><code>sticky</code></td>
+                <td>Toggles between <code>relative</code> and <code>fixed</code> depending on scroll position.</td>
+                <td>Yes</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Topic 15 -->
+      <section class="topic-section" id="flexbox">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 15</span>
+          <h2 class="topic-title">Modern Flexbox (1-Dimensional Layout)</h2>
+        </header>
+        <p>
+          Flexbox provides efficient alignment, distribution, and space allocation among items in a single dimension (either row or column).
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Flexbox Container &amp; Item Rules</span>
+            <span class="code-lang-badge">CSS</span>
+          </div>
+          <div class="code-block"><span class="syn-sel">.flex-container</span> {
+  <span class="syn-prop">display</span>: <span class="syn-val">flex</span>;
+  <span class="syn-prop">flex-direction</span>: <span class="syn-val">row</span>;            <span class="syn-comm">/* row | column */</span>
+  <span class="syn-prop">justify-content</span>: <span class="syn-val">space-between</span>;  <span class="syn-comm">/* Main-axis alignment: center, space-between */</span>
+  <span class="syn-prop">align-items</span>: <span class="syn-val">center</span>;             <span class="syn-comm">/* Cross-axis alignment: center, stretch */</span>
+  <span class="syn-prop">flex-wrap</span>: <span class="syn-val">wrap</span>;                 <span class="syn-comm">/* wrap onto multiple lines */</span>
+  <span class="syn-prop">gap</span>: <span class="syn-val">1.5rem</span>;                     <span class="syn-comm">/* Space between items */</span>
+}
+
+<span class="syn-sel">.flex-item</span> {
+  <span class="syn-prop">flex</span>: <span class="syn-val">1 1 250px</span>;                 <span class="syn-comm">/* flex-grow | flex-shrink | flex-basis */</span>
+}</div>
+        </div>
+      </section>
+
+      <!-- Topic 16 -->
+      <section class="topic-section" id="grid">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 16</span>
+          <h2 class="topic-title">CSS Grid (2-Dimensional Layout Engine)</h2>
+        </header>
+        <p>
+          While Flexbox is 1D (row or column), CSS Grid is a 2-dimensional system handling both columns and rows simultaneously:
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Responsive Auto-Fill CSS Grid</span>
+            <span class="code-lang-badge">CSS</span>
+          </div>
+          <div class="code-block"><span class="syn-sel">.grid-container</span> {
+  <span class="syn-prop">display</span>: <span class="syn-val">grid</span>;
+  <span class="syn-comm">/* Auto-responsive columns: expands, shrinks, wraps without media queries */</span>
+  <span class="syn-prop">grid-template-columns</span>: <span class="syn-func">repeat</span>(<span class="syn-val">auto-fit</span>, <span class="syn-func">minmax</span>(<span class="syn-val">300px</span>, <span class="syn-val">1fr</span>));
+  <span class="syn-prop">gap</span>: <span class="syn-val">2rem</span>;
+}
+
+<span class="syn-sel">.grid-card-wide</span> {
+  <span class="syn-prop">grid-column</span>: <span class="syn-val">span 2</span>;              <span class="syn-comm">/* Spans two columns */</span>
+}</div>
+        </div>
+      </section>
+
+      <!-- Topic 17 -->
+      <section class="topic-section" id="pseudo">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 17</span>
+          <h2 class="topic-title">Pseudo-Classes &amp; Pseudo-Elements</h2>
+        </header>
+        <ul style="margin-left: 1.5rem; color: #cbd5e1; line-height: 1.8;">
+          <li><strong>Pseudo-Classes (<code>:</code>):</strong> Target special interactive states.
+            <ul style="margin-left: 1.5rem;">
+              <li><code>:hover</code>: When mouse hovers over an element.</li>
+              <li><code>:focus</code>: When form element receives active focus.</li>
+              <li><code>:nth-child(2n)</code>: Alternating striped rows in tables.</li>
+            </ul>
+          </li>
+          <li><strong>Pseudo-Elements (<code>::</code>):</strong> Style specific virtual sub-parts of an element.
+            <ul style="margin-left: 1.5rem;">
+              <li><code>::before</code> &amp; <code>::after</code>: Inserts decorative visual content without touching HTML.</li>
+              <li><code>::placeholder</code>: Styles input placeholder copy.</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Topic 18 & 19 -->
+      <section class="topic-section" id="transitions-transforms">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 18 &amp; 19</span>
+          <h2 class="topic-title">Transitions, Transforms &amp; Keyframe Animations</h2>
+        </header>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Transitions and Keyframe Animations</span>
+            <span class="code-lang-badge">CSS3</span>
+          </div>
+          <div class="code-block"><span class="syn-comm">/* Smooth Hover Transition with 2D Transform */</span>
+<span class="syn-sel">.interactive-button</span> {
+  <span class="syn-prop">transition</span>: <span class="syn-val">all 0.3s ease</span>;
+}
+
+<span class="syn-sel">.interactive-button:hover</span> {
+  <span class="syn-prop">transform</span>: <span class="syn-func">translateY</span>(<span class="syn-val">-4px</span>) <span class="syn-func">scale</span>(<span class="syn-val">1.03</span>);
+  <span class="syn-prop">box-shadow</span>: <span class="syn-val">0 10px 25px rgba(0, 242, 254, 0.4)</span>;
+}
+
+<span class="syn-comm">/* Continuous Keyframe Animation */</span>
+<span class="syn-kw">@keyframes</span> <span class="syn-func">pulseGlow</span> {
+  <span class="syn-val">0%</span>   { <span class="syn-prop">opacity</span>: <span class="syn-val">0.4</span>; <span class="syn-prop">transform</span>: <span class="syn-func">scale</span>(<span class="syn-val">1</span>); }
+  <span class="syn-val">100%</span> { <span class="syn-prop">opacity</span>: <span class="syn-val">1</span>;   <span class="syn-prop">transform</span>: <span class="syn-func">scale</span>(<span class="syn-val">1.08</span>); }
+}
+
+<span class="syn-sel">.glowing-node</span> {
+  <span class="syn-prop">animation</span>: <span class="syn-val">pulseGlow 2s infinite alternate ease-in-out</span>;
+}</div>
+        </div>
+      </section>
+
+      <!-- Topic 20 -->
+      <section class="topic-section" id="responsive-media">
+        <header class="topic-header">
+          <span class="topic-num-badge">Topic 20</span>
+          <h2 class="topic-title">Responsive Web Design &amp; Media Queries</h2>
+        </header>
+        <p>
+          <strong>Responsive Web Design (RWD)</strong> ensures websites render fluidly across mobile phones, tablets, and desktop computers.
+        </p>
+        <p>
+          The bedrock of responsive web design requires the HTML viewport meta tag:
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Mobile Viewport Meta Tag</span>
+            <span class="code-lang-badge">HTML</span>
+          </div>
+          <div class="code-block"><span class="syn-tag">&lt;meta <span class="syn-attr">name</span>=<span class="syn-str">"viewport"</span> <span class="syn-attr">content</span>=<span class="syn-str">"width=device-width, initial-scale=1.0"</span>&gt;</span></div>
+        </div>
+        <p>
+          <strong>Media queries</strong> apply conditional CSS rules based on screen width thresholds (breakpoints):
+        </p>
+        <div class="code-container">
+          <div class="code-header">
+            <span class="code-title">Media Queries Syntax</span>
+            <span class="code-lang-badge">CSS</span>
+          </div>
+          <div class="code-block"><span class="syn-comm">/* Desktop Default */</span>
+<span class="syn-sel">.site-nav</span> { <span class="syn-prop">display</span>: <span class="syn-val">flex</span>; }
+
+<span class="syn-comm">/* Tablet Breakpoint (Screen width &lt;= 768px) */</span>
+<span class="syn-kw">@media</span> (<span class="syn-prop">max-width</span>: <span class="syn-val">768px</span>) {
+  <span class="syn-sel">.site-nav</span> {
+    <span class="syn-prop">flex-direction</span>: <span class="syn-val">column</span>;
+    <span class="syn-prop">gap</span>: <span class="syn-val">0.5rem</span>;
+  }
+}
+
+<span class="syn-comm">/* Smartphone Breakpoint (Screen width &lt;= 480px) */</span>
+<span class="syn-kw">@media</span> (<span class="syn-prop">max-width</span>: <span class="syn-val">480px</span>) {
+  <span class="syn-sel">.hero-title</span> {
+    <span class="syn-prop">font-size</span>: <span class="syn-val">1.8rem</span>;
+  }
+}</div>
+        </div>
+      </section>
+
+      <!-- Unit Summary -->
+      <div class="summary-card">
+        <h3 class="summary-title"><span>📌</span> Unit 3: Quick Revision &amp; Exam Checklist</h3>
+        <ul class="summary-list">
+          <li class="summary-item"><span class="summary-check">&check;</span> Draw the 4 concentric layers of the CSS Box Model (Content, Padding, Border, Margin).</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Explain why <code>box-sizing: border-box</code> is superior to <code>content-box</code>.</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Compare 1D Flexbox (<code>display: flex</code>) with 2D Grid (<code>display: grid</code>).</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Master the 5 positioning values (<code>static</code>, <code>relative</code>, <code>absolute</code>, <code>fixed</code>, <code>sticky</code>).</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Write an <code>@keyframes</code> animation and attach it via <code>animation</code> shorthand.</li>
+          <li class="summary-item"><span class="summary-check">&check;</span> Formulate mobile-first responsive media queries with standard breakpoints.</li>
+        </ul>
+      </div>
+
+      <!-- Unit Pagination Navigation -->
+      <nav class="unit-pagination" aria-label="Unit Navigation">
+        <a href="unit2.html" class="pag-card">
+          <span class="pag-label">Previous Module</span>
+          <span class="pag-title">&larr; Unit 2: HTML5 Structure</span>
+        </a>
+        <a href="index.html" class="pag-card pag-home">
+          <span class="pag-label">Course Hub</span>
+          <span class="pag-title">Home Portal 🏠</span>
+        </a>
+        <a href="unit4.html" class="pag-card" style="text-align: right;">
+          <span class="pag-label">Next Module</span>
+          <span class="pag-title">Unit 4: JavaScript &amp; DOM &rarr;</span>
+        </a>
+      </nav>
+
+    </div>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>WEB TECHNOLOGY</h3>
+          <p class="footer-desc">
+            An exhaustive 5-unit educational resource engineered for academic excellence, technical mastery, and semester examination readiness.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Course Units</h4>
+          <ul class="footer-links">
+            <li><a href="unit1.html">Unit 1: Internet Fundamentals</a></li>
+            <li><a href="unit2.html">Unit 2: HTML5 Structure</a></li>
+            <li><a href="unit3.html">Unit 3: CSS3 Styling</a></li>
+            <li><a href="unit4.html">Unit 4: JavaScript &amp; DOM</a></li>
+            <li><a href="unit5.html">Unit 5: Backend &amp; Security</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Unit 3 Topics</h4>
+          <ul class="footer-links">
+            <li><a href="#box-model">Box Model</a></li>
+            <li><a href="#flexbox">Flexbox Layout</a></li>
+            <li><a href="#grid">CSS Grid</a></li>
+            <li><a href="#positioning">Positioning</a></li>
+            <li><a href="#responsive-media">Media Queries</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Credits</h4>
+          <p style="font-size: 0.85rem; color: #94a3b8; line-height: 1.6;">
+            Created by <strong style="color: var(--cyan-light);">Altaf Alam</strong><br>
+            Designed &amp; Developed with AI Assistance
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-credit-text">
+          Web Technology – Academic Project | Created by <strong>Altaf Alam</strong>
+        </p>
+        <p class="footer-ai-text">
+          Designed &amp; Developed with AI Assistance
+        </p>
+        <p class="footer-copy">
+          &copy; 2026 Altaf Alam. Suitable for College Coursework &amp; Project Evaluation. Built with Pure HTML5 &amp; CSS3.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
